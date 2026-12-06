@@ -13,11 +13,11 @@ layout: simple
 - [Input to the SCAC Facilities Subcommittee from the U.S. Muon Collider Collaboration](https://arxiv.org/abs/2609.37117), Jindariani et al. (2026)
 - [The Forward Neutrino Flux and its Secondaries at a 10 TeV Muon Collider](https://arxiv.org/abs/2608.02718), Choi, Hostert, Li, and Liu (2026)
 - [MAIA: A new detector concept for a 10 TeV muon collider](https://arxiv.org/abs/2502.00181), Bell et al. (2025)
-- [Input from IMCC to the European Strategy Process](https://indico.cern.ch/event/1439855/contributions/6461618/)
-- [Interim report for the International Muon Collider Collaboration](https://arxiv.org/abs/2407.12450)
-- [Towards a Muon Collider](https://arxiv.org/abs/2303.08533), EPJC
-- [Muon Collider Forum Report](https://arxiv.org/abs/2209.01318), Snowmass white paper
-- [Future Collider Implementation Task Force Report](https://arxiv.org/abs/2208.06030), Snowmass white paper
+- [Input from IMCC to the European Strategy Process](https://indico.cern.ch/event/1439855/contributions/6461618/) (2025)
+- [Interim report for the International Muon Collider Collaboration](https://arxiv.org/abs/2407.12450) (2024)
+- [Towards a Muon Collider](https://arxiv.org/abs/2303.08533), EPJC (2023)
+- [Muon Collider Forum Report](https://arxiv.org/abs/2209.01318), Snowmass white paper (2022)
+- [Future Collider Implementation Task Force Report](https://arxiv.org/abs/2208.06030), Snowmass white paper (2022)
 
 ## Recent papers
 
