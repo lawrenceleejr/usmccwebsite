@@ -42,10 +42,6 @@ name = "Columbia University"
 state = "NY"
 
 [[institution]]
-name = "Cornell University"
-state = "NY"
-
-[[institution]]
 name = "Fermi National Accelerator Laboratory"
 state = "IL"
 
