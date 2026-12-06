@@ -217,6 +217,11 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
   .main-menu > div.md\:hidden { display: block !important; }
 }
 
+/* Card, step, and tile titles keep the heading color (they are styled text,
+   not headings, so the page outline doesn't skip levels). */
+.cc-title { color: rgb(var(--color-neutral-800)); }
+html.dark .cc-title { color: rgb(var(--color-neutral-100)); }
+
 /* Readability (design audit, Dec 2026)
    - Dark mode: the theme's neutral-400 (TOC and footer links) is 3.3:1 on the
      navy background; neutral-300 is 6.2:1. Pink links on the lighter card
