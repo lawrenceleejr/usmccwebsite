@@ -127,9 +127,9 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 /* Member institutions by region and state */
 .cc-region { margin: 1.1rem 0; }
 .cc-region-name { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; opacity: .7; margin: 0 0 .5rem !important; font-weight: 700; }
-.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .25rem .75rem; margin: .4rem 0 0; font-size: .9rem; }
-.cc-states dt { font-weight: 700; font-variant-numeric: tabular-nums; opacity: .7; }
-.cc-states dd { margin: 0; }
+.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .3rem .75rem; margin: .4rem 0 0 !important; font-size: .9rem; line-height: 1.45; }
+.cc-states dt, .cc-states dd { margin: 0 !important; padding: 0 !important; }
+.cc-states dt { font-weight: 700; opacity: .7; }
 
 /* People page: the two charts share a row while each has room for its
    whole legend (Chart.js silently drops legend entries that don't fit) and
