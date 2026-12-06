@@ -130,6 +130,23 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-wg-card .cc-wg-meta { font-size: .82rem; opacity: .7; margin: 0 0 .5rem !important; }
 .cc-wg-card p { margin: .35rem 0 0 !important; font-size: .92rem; }
 
+/* Compact news list (homepage and Press page) */
+.cc-news { list-style: none; padding-left: 0 !important; margin: 1rem 0 !important; }
+.cc-news .cc-news-item { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; align-items: start;
+  margin: 0 !important; padding: 1rem 0 !important; border-top: 1px solid var(--cc-border); }
+.cc-news .cc-news-item::before { content: none !important; }
+.cc-news .cc-news-item:first-child { border-top: 0; }
+.cc-news-thumb { display: block; }
+.cc-news-thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; margin: 0 !important; }
+.cc-news-title { font-weight: 600; text-decoration: none !important; }
+.cc-news-title:hover { text-decoration: underline !important; }
+.cc-news-date { font-size: .8rem; opacity: .7; margin: .15rem 0 .3rem; }
+.cc-news-summary { margin: 0 !important; font-size: .9rem; line-height: 1.5; opacity: .85;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--cc-news-lines, 2); line-clamp: var(--cc-news-lines, 2); overflow: hidden; }
+@media (max-width: 639px) {
+  .cc-news .cc-news-item { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; }
+}
+
 /* Paper feed (Papers page) */
 .cc-papers { list-style: none; padding-left: 0 !important; margin: 1rem 0 !important; }
 .cc-papers li { margin: 0 0 .9rem !important; padding-left: 0 !important; }
@@ -186,4 +203,14 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
   .people-grid .thumbnail_card {
     height: 140px;
   }
+}
+
+/* Top menu: the theme shows the full menu from 853px, but with the
+   collaboration menu it only fits from about 1000px; in between every item
+   wrapped mid-word (a common laptop width at 125-150% zoom). Use the menu
+   button up to 1023px instead. */
+@media (min-width: 853px) and (max-width: 1023px) {
+  .main-menu > div > nav.md\:flex { display: none !important; }
+  .main-menu > div > div.md\:hidden { display: flex !important; }
+  .main-menu > div.md\:hidden { display: block !important; }
 }

@@ -26,6 +26,12 @@ parent = "collaboration"
 pageRef = "collaboration/institutions"
 weight = 13
 
+[[main]]
+name = "Membership database"
+parent = "collaboration"
+url = "https://db.muoncollider.us/"
+weight = 14
+
 # ── Join ───────────────────────────────────────────────────────────
 [[main]]
 name = "Join"

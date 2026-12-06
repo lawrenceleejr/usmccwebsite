@@ -12,7 +12,7 @@ title: Resources
 
 [MuCol](https://mucol.web.cern.ch/) - European Design Study 
 
-[Common questions](/misconceptions) - Answers to frequently asked questions and objections about muon colliders
+[Common questions](/misconceptions/) - Answers to frequently asked questions and objections about muon colliders
 
 ## Overview Videos
 
@@ -67,6 +67,12 @@ See the [Papers](/papers/) page for featured papers and a live feed of new muon 
 ## Templates
 
 [USMCC LaTeX template](/files/USMCC_LaTeX_template.zip) (zip) - REVTeX 4.2 document with the USMCC logo, ready for Overleaf
+
+## Wallpapers
+
+[MAIA wallpaper pack](https://www.dropbox.com/scl/fi/4r90rpv1w6kwl8lfshoim/MAIA_WallpaperPack_260930.zip?rlkey=h2ssccxzetjufr67zig18waw9&dl=1) (zip, 102 MB) - 11 renders of the MAIA detector concept with simulated muon collider events, 3840 × 2160
+
+![One of the MAIA wallpapers: a cutaway render of the MAIA detector](maia_wallpaper_preview.jpg)
 
 ## Official USMCC logos
 

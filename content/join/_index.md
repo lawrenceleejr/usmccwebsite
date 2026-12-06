@@ -24,5 +24,5 @@ change this later from your account.
 ## After you register
 
 - The collaboration's [mailing lists](/join/mailing-lists/) come from the membership database, so registering is also how you get meeting and seminar announcements.
-- Come to a [seminar](/seminars/) or a collaboration meeting. Both are listed on [Indico](https://indico.muoncollider.us/).
+- Come to a collaboration meeting or another [event](/events/). Meetings are also listed on [Indico](https://indico.muoncollider.us/).
 - If you are new to the field, see the [newcomer guide](/join/start-here/).
