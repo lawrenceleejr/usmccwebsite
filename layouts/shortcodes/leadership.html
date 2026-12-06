@@ -1,0 +1,10 @@
+{{- /* Elected leadership cards (content/leadership/), ordered by weight: the
+       first two (Chair and Vice Chair) on their own centered row, everyone
+       else on the row below. Usage: {{< leadership >}} */ -}}
+{{- $all := sort (where site.RegularPages "Type" "leadership") "Weight" -}}
+<section class="leadership-grid leadership-top w-full grid gap-people">
+  {{- range first 2 $all }}{{ partial "article-link/people-card.html" . }}{{ end -}}
+</section>
+<section class="leadership-grid w-full grid gap-people">
+  {{- range after 2 $all }}{{ partial "article-link/people-card.html" . }}{{ end -}}
+</section>
