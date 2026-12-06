@@ -1,9 +1,13 @@
 {{ $disableImageOptimization := .Page.Site.Params.disableImageOptimization | default false }}
-{{ with .Params.externalUrl }}
-<a href="{{ . }}" target="_blank" rel="external" class="min-w-full">
-  {{ else }}
-  <a href="{{ .RelPermalink }}" class="min-w-full">
-    {{ end }}
+{{/* Cards link only to an external page (ORCID or website). A member
+     without one gets a plain card: their page on this site has nothing on
+     it, so there is nothing to link to. */}}
+{{ $url := .Params.externalUrl }}
+{{ if $url }}
+<a href="{{ $url }}" target="_blank" rel="external" class="min-w-full">
+{{ else }}
+<div class="min-w-full">
+{{ end }}
     <div class="min-h-full border border-neutral-200 dark:border-neutral-700 border-2 rounded overflow-hidden shadow-2xl relative">
 
       {{- with $.Params.images -}}
@@ -49,7 +53,7 @@
       <div class="px-2 py-2">
 
         {{/* Same name style for every member, with or without an ORCID link */}}
-        <div class="text-sm font-semibold text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral">
+        <div class="text-sm font-semibold text-neutral-800 dark:text-neutral{{ if $url }} decoration-primary-500 hover:underline hover:underline-offset-2{{ end }}">
           {{ .Title | emojify }}
         </div>
 
@@ -67,4 +71,4 @@
 
       </div>
     </div>
-  </a>
+  {{ if $url }}</a>{{ else }}</div>{{ end }}
