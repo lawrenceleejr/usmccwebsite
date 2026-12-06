@@ -162,13 +162,6 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-paper-meta { display: block; font-size: .85rem; color: var(--cc-muted); }
 .cc-feed-status { font-size: .9rem; color: var(--cc-muted); }
 
-/* Member institutions by region and state */
-.cc-region { margin: 1.1rem 0; }
-.cc-region-name { font-size: .8rem; text-transform: uppercase; letter-spacing: .07em; color: var(--cc-muted); margin: 0 0 .5rem !important; font-weight: 700; }
-.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .3rem .75rem; margin: .4rem 0 0 !important; font-size: .9rem; line-height: 1.45; }
-.cc-states dt, .cc-states dd { margin: 0 !important; padding: 0 !important; }
-.cc-states dt { font-weight: 700; color: var(--cc-muted); }
-
 /* Governance page leadership cards: Chair and Vice Chair centered on the
    first row, the rest below, all the same card width. Two per row on phones. */
 .leadership-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: .3rem; }
@@ -237,7 +230,7 @@ html.dark :is(.toc-right, .toc-inside) a.active { color: rgb(var(--color-primary
 html.dark :is(.cc-card, .cc-step, .cc-wg-card, .cc-note, .cc-faq) a:not(.cc-btn) { color: rgb(var(--color-primary-300)); }
 
 /* - Keep running text to a comfortable line length (~72 characters). */
-.prose :where(p, ul, ol, dl, details, blockquote):not(.cc-papers, .cc-news, .cc-states) { max-width: 72ch; }
+.prose :where(p, ul, ol, dl, details, blockquote):not(.cc-papers, .cc-news) { max-width: 72ch; }
 .prose .cc-lead { max-width: none; }
 
 /* - Phone header icons are 16-18px; give them a 32px touch area without
