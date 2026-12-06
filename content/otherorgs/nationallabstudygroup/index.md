@@ -4,6 +4,10 @@ cascade:
   showReadingTime: false
 ---
 
+## Report
+
+The study group's report, [Report of the National Lab Accelerator Study Group for a Muon Collider](https://arxiv.org/abs/2611.06680), is on the arXiv.
+
 ## Charge to the National Lab Accelerator Study Group for a Muon Collider
 
 The purpose of this study group is to:
