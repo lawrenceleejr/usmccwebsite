@@ -242,18 +242,33 @@ html.dark :is(.cc-card, .cc-step, .cc-wg-card, .cc-note, .cc-faq) a:not(.cc-btn)
    got the default thick grey bar on a black track; the theme's script also
    forces overflow-y: scroll, which shows the track even when nothing
    scrolls. Thin, rounded, translucent thumb on no track instead. */
-#TOCView {
-  overflow-y: auto !important;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(var(--color-neutral-400), .45) transparent;
-}
-html.dark #TOCView { scrollbar-color: rgba(var(--color-neutral-300), .35) transparent; }
-#TOCView::-webkit-scrollbar { width: 6px; }
+#TOCView { overflow-y: auto !important; }
+
+/* Chrome, Edge, Safari: a slim rounded thumb, inset from the edges by a
+   transparent border, with no track and no arrow buttons. These rules only
+   apply when scrollbar-width/scrollbar-color are NOT set: Chrome 121+ draws
+   its own rectangular bar if they are, so those go to Firefox only below. */
+#TOCView::-webkit-scrollbar { width: 12px; }
 #TOCView::-webkit-scrollbar-track { background: transparent; }
-#TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-400), .45); border-radius: 999px; }
-#TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-400), .7); }
-html.dark #TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-300), .35); }
-html.dark #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-300), .6); }
+#TOCView::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+#TOCView::-webkit-scrollbar-thumb {
+  min-height: 48px;
+  border: 4px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+  background-color: rgba(var(--color-neutral-400), .35);
+}
+#TOCView:hover::-webkit-scrollbar-thumb { background-color: rgba(var(--color-neutral-400), .55); }
+#TOCView::-webkit-scrollbar-thumb:hover { background-color: rgba(var(--color-neutral-400), .8); }
+html.dark #TOCView::-webkit-scrollbar-thumb { background-color: rgba(var(--color-neutral-300), .25); }
+html.dark #TOCView:hover::-webkit-scrollbar-thumb { background-color: rgba(var(--color-neutral-300), .45); }
+html.dark #TOCView::-webkit-scrollbar-thumb:hover { background-color: rgba(var(--color-neutral-300), .7); }
+
+/* Firefox (no ::-webkit-scrollbar support): its own thin, rounded bar. */
+@supports not selector(::-webkit-scrollbar) {
+  #TOCView { scrollbar-width: thin; scrollbar-color: rgba(var(--color-neutral-400), .45) transparent; }
+  html.dark #TOCView { scrollbar-color: rgba(var(--color-neutral-300), .35) transparent; }
+}
 
 /* Menu links to other sites (Membership database, Indico) get a small ↗,
    desktop dropdowns and the phone menu alike. The arrow is hidden from
