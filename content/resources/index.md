@@ -12,7 +12,7 @@ title: Resources
 
 [MuCol](https://mucol.web.cern.ch/) - European Design Study 
 
-[Common questions](/misconceptions) - Answers to frequently asked questions and objections about muon colliders
+[Common questions](/misconceptions/) - Answers to frequently asked questions and objections about muon colliders
 
 ## Overview Videos
 
