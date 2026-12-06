@@ -5,7 +5,7 @@ cascade:
   showReadingTime: false
 ---
 
-**Great progress has been made towards identifying signals and rejecting muon beam-induced background, but there's still much more to do.** <!--more--> 
+**While great progress has been made towards identifying signals and rejecting muon beam-induced background, there is still a lot of low-hanging fruit, ready for new contributions.** <!--more--> 
 **Check out software packages [here](https://github.com/MuonColliderSoft), and join the [meetings](https://indico.cern.ch/category/18214/) hosted by IMCC.**
 
 ## Software and Simulation Needs
