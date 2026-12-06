@@ -64,6 +64,10 @@ See the [Papers](/papers/) page for featured papers and a live feed of new muon 
 
 [Input to European Strategy](https://indico.cern.ch/event/1439855/contributions/6461576/attachments/3076691/5443733/152-Update-ESPPU_USMCC_draft_v8.pdf)
 
+## Templates
+
+[USMCC LaTeX template](/files/USMCC_LaTeX_template.zip) (zip) - REVTeX 4.2 document with the USMCC logo, ready for Overleaf
+
 ## Official USMCC logos
 
 {{< gallery >}}
