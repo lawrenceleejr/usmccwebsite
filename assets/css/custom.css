@@ -258,8 +258,8 @@ html.dark #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color
 /* Menu links to other sites (Membership database, Indico) get a small ↗,
    desktop dropdowns and the phone menu alike. The arrow is hidden from
    screen readers (the "/ ''" alt text). */
-.menuhide a[target="_blank"] p::after,
-#menu-wrapper a[target="_blank"] p::after {
+.menuhide a[target="_blank"] p:not(:empty)::after,
+#menu-wrapper a[target="_blank"] p:not(:empty)::after {
   content: "\2197";
   content: "\2197" / "";
   display: inline-block;
