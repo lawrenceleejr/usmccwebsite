@@ -49,4 +49,4 @@ Zhang (ANL), Bob Zwaska (FNAL).
 ## Past leadership
 
 The members of the interim Coordinating Committee and its focus-area conveners are listed in
-the [leadership archive](/contact/leadership_archive/).
+the [leadership archive](/collaboration/leadership-archive/).
