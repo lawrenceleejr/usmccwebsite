@@ -35,3 +35,24 @@
   background-size:cover; 
   background-position:center;*/
 }
+
+/* People page: the two charts share a row while they fit and stack when
+   they don't, and shrink with the screen instead of forcing a sideways
+   scroll (a flex item won't shrink below its content without min-width: 0). */
+.people-charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  text-align: center;
+}
+.people-chart {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+
+/* People cards on phones: two to a row, with a shorter photo. */
+@media (max-width: 639px) {
+  .people-grid .thumbnail_card {
+    height: 140px;
+  }
+}

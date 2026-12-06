@@ -206,8 +206,8 @@ with open(output_file, "w") as f:
     #f.write("layout: simple\n")
     f.write("---\n")
 
-    f.write('<div style="display: flex; gap: 3rem; text-align: center;">\n')
-    f.write('<div style="flex: 1;">\n')
+    f.write('<div class="people-charts">\n')
+    f.write('<div class="people-chart">\n')
     f.write('Area\n')
     f.write("{{< chart >}}\n")
     f.write("type: 'pie',\n")
@@ -239,7 +239,7 @@ with open(output_file, "w") as f:
     f.write("{{< /chart >}}\n")
     f.write('</div>\n')
 
-    f.write('<div style="flex: 1;">\n')
+    f.write('<div class="people-chart">\n')
     f.write('Career Stage\n')
     f.write("{{< chart >}}\n")
     f.write("type: 'pie',\n")
