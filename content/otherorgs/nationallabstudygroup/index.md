@@ -23,7 +23,7 @@ The group is not tasked with developing a full collider concept or roadmap, but 
 
 Strong emphasis should be placed on coordination across U.S. national labs, as well as alignment with international efforts, to ensure that the U.S. program is both complementary and high impact in the global context.
 
-The study group is expected to deliver a written report by July 1, 2026.
+The study group delivered its report on November 4, 2026.
 
 ## Membership
 
