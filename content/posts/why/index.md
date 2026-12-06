@@ -1,6 +1,6 @@
 ---
 title: "Why a Muon Collider?"
-description: "The case for a muon collider — and why now is the moment to build one."
+description: "The case for a muon collider, and why the R&D needs to happen now."
 weight: 1
 cascade:
   showReadingTime: false
@@ -44,8 +44,8 @@ Piggybacking off of planned upgrades for Fermilab's proton complex, there is an
 opportunity to build a Fermilab-sited muon collider, bringing the energy frontier back to
 US soil.
 
-## Curious to go deeper?
+## More
 
-- Explore the science: [Physics & Theory](/posts/physics/) · [Accelerator R&D](/posts/accelerator/) · [Detector R&D](/posts/detector/) · [Software & Computing](/posts/reconstruction/)
-- Have a hard question? We love those — see [Big Questions](/misconceptions/).
-- Ready to get involved? [Join the collaboration](/join/).
+- The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/) and [software](/posts/reconstruction/).
+- [Common questions](/misconceptions/) about muon colliders.
+- [How to join](/join/) the collaboration.

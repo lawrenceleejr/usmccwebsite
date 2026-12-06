@@ -1,0 +1,4 @@
+{{- /* A count from data/members.json, which scripts/getPeople.py rewrites from
+       the membership database: {{< members "members" >}} or
+       {{< members "institutions" >}}. */ -}}
+{{- index site.Data.members (.Get 0) -}}

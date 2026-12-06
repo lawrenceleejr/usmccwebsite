@@ -1,4 +1,4 @@
-# Main navigation — reframed around the collaboration.
+# Main navigation.
 # Parent entries carry an `identifier`; child entries reference it via `parent`.
 
 # ── Collaboration ─────────────────────────────────────────────────
@@ -9,44 +9,44 @@ pageRef = "collaboration"
 weight = 10
 
 [[main]]
-name = "Mission & Goals"
+name = "Mission"
 parent = "collaboration"
 pageRef = "collaboration/mission"
 weight = 11
 
 [[main]]
-name = "Structure & Governance"
+name = "Governance"
 parent = "collaboration"
 pageRef = "collaboration/governance"
 weight = 12
 
 [[main]]
-name = "Member Institutions"
+name = "Member institutions"
 parent = "collaboration"
 pageRef = "collaboration/institutions"
 weight = 13
 
-# ── Join Us ───────────────────────────────────────────────────────
+# ── Join ───────────────────────────────────────────────────────────
 [[main]]
-name = "Join Us"
+name = "Join"
 identifier = "join"
 pageRef = "join"
 weight = 20
 
 [[main]]
-name = "How to Join"
+name = "How to join"
 parent = "join"
 pageRef = "join"
 weight = 21
 
 [[main]]
-name = "Mailing Lists"
+name = "Mailing lists"
 parent = "join"
 pageRef = "join/mailing-lists"
 weight = 22
 
 [[main]]
-name = "Start Here (Newcomers)"
+name = "Newcomer guide"
 parent = "join"
 pageRef = "join/start-here"
 weight = 23
@@ -59,37 +59,37 @@ pageRef = "posts/why"
 weight = 30
 
 [[main]]
-name = "Why a Muon Collider"
+name = "Why a muon collider"
 parent = "science"
 pageRef = "posts/why"
 weight = 31
 
 [[main]]
-name = "Physics & Theory"
+name = "Physics"
 parent = "science"
 pageRef = "posts/physics"
 weight = 32
 
 [[main]]
-name = "Accelerator R&D"
+name = "Accelerator"
 parent = "science"
 pageRef = "posts/accelerator"
 weight = 33
 
 [[main]]
-name = "Detector R&D"
+name = "Detector"
 parent = "science"
 pageRef = "posts/detector"
 weight = 34
 
 [[main]]
-name = "Software & Computing"
+name = "Software"
 parent = "science"
 pageRef = "posts/reconstruction"
 weight = 35
 
 [[main]]
-name = "Big Questions"
+name = "Common questions"
 parent = "science"
 pageRef = "misconceptions"
 weight = 36

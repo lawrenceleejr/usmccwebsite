@@ -7,22 +7,17 @@ _build:
 
 ## Get in touch
 
-The best way to reach the collaboration is our coordination email. Whether you'd like to
-join, ask a question, or learn more about the muon collider effort, we're glad to hear from
-you.
+For questions about the collaboration or the muon collider effort, email the coordination
+team at [usmcc-coord@fnal.gov](mailto:usmcc-coord@fnal.gov). To become a member, see
+[How to join](/join/).
 
-<div class="cc-cta-row">
-  <a class="cc-btn cc-btn-primary" href="mailto:usmcc-coord@fnal.gov">Email the collaboration →</a>
-  <a class="cc-btn cc-btn-secondary" href="/join/">How to join</a>
-</div>
+The elected leadership, the organization chart and the Leadership Strategy Group are on the
+[Governance](/collaboration/governance/) page. Members are listed on the
+[People](/people/) page.
 
-Looking for our leadership, the organization chart, or the Leadership Strategy Group?
-You'll find them all on [Structure & Governance](/collaboration/governance/). To meet our
-members, see the [People](/people/) page.
+## Muon collider speakers
 
-## Muon Collider speakers
-
-For requests for a muon collider speaker at a conference, please reach out to our
+To request a muon collider speaker for a conference, contact our
 [Speakers Committee](mailto:usmcc-speakers@fnal.gov) (chair: Kevin Black).
 
 If you're interested in inviting a colloquium or seminar speaker to your institute, here's

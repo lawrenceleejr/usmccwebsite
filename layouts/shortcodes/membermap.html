@@ -1,5 +1,6 @@
-{{- /* Member institutions summarized by US Census region + state, from
-       data/institutions.toml. Hover a chip to see the institutions in that state. */ -}}
+{{- /* Member institutions by US Census region and state, from
+       data/institutions.toml. Each state's institutions are listed in full
+       (no hover-only tooltips, which phones can't show). */ -}}
 {{- $insts := .Site.Data.institutions.institution -}}
 {{- $intl := where $insts "intl" true -}}
 {{- $usCount := sub (len $insts) (len $intl) -}}
@@ -19,7 +20,7 @@
 <div class="cc-stats" style="max-width:520px;">
   <div><div class="cc-stat-num">{{ $usCount }}</div><div class="cc-stat-label">US institutions</div></div>
   <div><div class="cc-stat-num">{{ len $covered }}</div><div class="cc-stat-label">States &amp; DC</div></div>
-  <div><div class="cc-stat-num">{{ len $intl }}</div><div class="cc-stat-label">Int'l partners</div></div>
+  <div><div class="cc-stat-num">{{ len $intl }}</div><div class="cc-stat-label">International</div></div>
 </div>
 
 {{ range $r := $regions }}
@@ -28,15 +29,15 @@
   {{ if $regionHas }}
   <div class="cc-region">
     <p class="cc-region-name">{{ $r.name }}</p>
-    <div class="cc-chips">
+    <dl class="cc-states">
       {{- range $st := $r.states -}}
         {{- $m := where $insts "state" $st -}}
         {{- with $m -}}
-          {{- $names := slice -}}{{- range . -}}{{- $names = $names | append .name -}}{{- end -}}
-          <span class="cc-chip" title="{{ delimit $names ", " }}">{{ $st }} <span class="cc-chip-n">{{ len . }}</span></span>
+          {{- $names := slice -}}{{- range sort . "name" -}}{{- $names = $names | append .name -}}{{- end -}}
+          <dt>{{ $st }}</dt><dd>{{ delimit $names "; " }}</dd>
         {{- end -}}
       {{- end -}}
-    </div>
+    </dl>
   </div>
   {{ end }}
 {{ end }}
@@ -44,8 +45,8 @@
 {{ with $intl }}
 <div class="cc-region">
   <p class="cc-region-name">International partners</p>
-  <div class="cc-chips">
-    {{- range . -}}<span class="cc-chip" title="{{ .country }}">{{ .name }}</span>{{- end -}}
-  </div>
+  <dl class="cc-states">
+    {{- range sort . "name" -}}<dt></dt><dd>{{ .name }} ({{ .country }})</dd>{{- end -}}
+  </dl>
 </div>
 {{ end }}

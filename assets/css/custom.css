@@ -106,9 +106,8 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
   border-left: 4px solid var(--cc-accent); background: var(--cc-panel);
   padding: .9rem 1.1rem; border-radius: .3rem; margin: 1.25rem 0;
 }
-.cc-note.cc-note-yellow { border-left-color: var(--cc-yellow); }
 
-/* Big Questions / FAQ */
+/* FAQ (Common questions page) */
 .cc-faq { margin: 1.25rem 0; border: 1px solid var(--cc-border); border-radius: .6rem; overflow: hidden; }
 .cc-faq + .cc-faq { margin-top: .75rem; }
 .cc-faq summary { cursor: pointer; padding: 1rem 1.15rem; font-weight: 700; font-size: 1.08rem; list-style: none; background: var(--cc-panel); }
@@ -118,34 +117,20 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-faq .cc-faq-body { padding: .25rem 1.15rem 1.1rem; }
 .cc-faq .cc-faq-body p { margin: .6rem 0 0 !important; }
 
-/* Working-group / info tiles */
+/* Info tiles (Mailing lists page) */
 .cc-wg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
 .cc-wg-card { padding: 1.15rem; border-radius: .6rem; border: 1px solid var(--cc-border); background: var(--cc-panel); }
 .cc-wg-card h4 { margin: 0 0 .35rem !important; font-size: 1.05rem; }
 .cc-wg-card .cc-wg-meta { font-size: .82rem; opacity: .7; margin: 0 0 .5rem !important; }
 .cc-wg-card p { margin: .35rem 0 0 !important; font-size: .92rem; }
 
-.cc-pill {
-  display: inline-block; padding: .12rem .55rem; border-radius: 999px;
-  background: var(--cc-panel); border: 1px solid var(--cc-border);
-  font-size: .72rem; font-weight: 600; letter-spacing: .03em; margin: 0 .2rem .3rem 0;
-}
-
-/* Member institutions by region / state */
+/* Member institutions by region and state */
 .cc-region { margin: 1.1rem 0; }
 .cc-region-name { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; opacity: .7; margin: 0 0 .5rem !important; font-weight: 700; }
-.cc-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
-.cc-chip {
-  display: inline-flex; align-items: baseline; gap: .4rem; padding: .3rem .6rem;
-  border-radius: .45rem; border: 1px solid var(--cc-border); background: var(--cc-panel);
-  font-size: .85rem; font-weight: 600; white-space: nowrap;
-}
-.cc-chip .cc-chip-n {
-  font-variant-numeric: tabular-nums; font-size: .72rem; font-weight: 800;
-  color: #fff; background: var(--cc-blue); border-radius: 999px; padding: .02rem .4rem;
-}
-html.dark .cc-chip .cc-chip-n { color: #06122b; background: #7fb0ff; }
-.cc-region-empty { opacity: .5; font-size: .85rem; }
+.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .25rem .75rem; margin: .4rem 0 0; font-size: .9rem; }
+.cc-states dt { font-weight: 700; font-variant-numeric: tabular-nums; opacity: .7; }
+.cc-states dd { margin: 0; }
+
 /* People page: the two charts share a row while each has room for its
    whole legend (Chart.js silently drops legend entries that don't fit) and
    stack on phones. They shrink with the screen instead of forcing a sideways
