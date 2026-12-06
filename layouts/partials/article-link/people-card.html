@@ -25,9 +25,12 @@
         <div class="w-full thumbnail_card sm:thumbnail_card nozoom" style="background-image:url({{ .RelPermalink }});"></div>
         {{ end }}
       {{ else }}
-        {{ with .Resize "600x" }}
-        <div class="w-full thumbnail_card sm:thumbnail_card nozoom" style="background-image:url({{ .RelPermalink }});"></div>
-        {{ end }}
+        {{/* Photos are only ever scaled down, with a high-quality filter and
+             encoding; a photo already narrower than 800px is served as it
+             is rather than being upscaled and re-compressed. */}}
+        {{ $img := . }}
+        {{ if gt .Width 800 }}{{ $img = .Resize "800x q90 Lanczos" }}{{ end }}
+        <div class="w-full thumbnail_card sm:thumbnail_card nozoom" style="background-image:url({{ $img.RelPermalink }});"></div>
       {{ end }}
       {{- else -}}
       {{- with $.Site.Params.images }}
@@ -45,21 +48,10 @@
       <!-- Controls padding of text on each card -->
       <div class="px-2 py-2">
 
-        {{ with .Params.externalUrl }}
-        <div>
-          <div
-            class="text-sm text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral">
-            {{ $.Title | emojify }}
-            <!--<span class="text-xs align-top cursor-default text-neutral-400 dark:text-neutral-500">
-              <span class="rtl:hidden">&#8599;</span>
-              <span class="ltr:hidden">&#8598;</span>
-            </span>-->
-          </div>
+        {{/* Same name style for every member, with or without an ORCID link */}}
+        <div class="text-sm font-semibold text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral">
+          {{ .Title | emojify }}
         </div>
-        {{ else }}
-        <div class="font-bold text-xl text-neutral-800 decoration-primary-500 hover:underline hover:underline-offset-2 dark:text-neutral"
-          href="{{ .RelPermalink }}">{{ .Title | emojify }}</div>
-        {{ end }}
 
         <div class="text-sm text-neutral-500 dark:text-neutral-400">
           {{ partial "article-meta/basic.html" . }}

@@ -7,9 +7,10 @@ database serves only members who are active AND consented to being listed
 publicly (and only their public photo), so nobody who opted out can appear
 here — don't work around it by hand-editing the generated files.
 
-Photos come from the database too. A member without a database photo falls
-back to a file in saved_photos/ named after them (FirstLast.jpg/png/...),
-then to the default featured.png.
+Photos come only from the database, stored exactly as it serves them (WebP,
+already normalized) so they are never re-compressed here. A member without a
+database photo gets the default featured.png; the old saved_photos/ folder is
+no longer used.
 
 Run `python getPeople.py` from within the scripts directory.
 """
@@ -20,15 +21,9 @@ import re
 import shutil
 import sys
 from io import BytesIO
-from pathlib import Path
 
 import requests
 from PIL import Image
-from pillow_heif import register_heif_opener
-
-import resizePhotos
-
-register_heif_opener()  # Add HEIC/HEIF support to PIL (saved_photos fallbacks)
 
 # Path options
 API_URL = os.environ.get("USMCCDB_API", "https://db.muoncollider.us/api/v1")
@@ -75,8 +70,20 @@ def getArea(person):
     return ", ".join(labels)
 
 
+# Members whose career stage is "other" show the position they typed in
+# themselves (the database's professional_title, e.g. "Lab Emeritus") rather
+# than a bare "Other"; "Other" is only the last resort.
 def getPosition(person):
-    return CAREER_LABELS.get(person.get("career_stage"), "Other")
+    stage = person.get("career_stage")
+    title = re.sub(r"\s+", " ", person.get("professional_title") or "").strip()
+    if stage == "other" and title:
+        return title
+    return CAREER_LABELS.get(stage, "Other")
+
+
+# Display name with stray whitespace collapsed ("Michael  Hedges")
+def getName(person):
+    return re.sub(r"\s+", " ", person["name"]).strip()
 
 
 # Make alphanumeric tags to ID institutes
@@ -92,38 +99,29 @@ def getFname(person):
 
 
 def getPhoto(person, fname, person_path):
-    """Put featured.<ext> in the person's folder: the database photo first,
-    then a saved_photos/<fname>.* file, then the default image."""
+    """Put featured.<ext> in the person's folder: the database photo if the
+    member has one, otherwise the default image."""
     if glob.glob(f"{person_path}featured.*"):
         return
 
-    # The database serves the photo only while the member is listed; it is
-    # already normalized (WebP, capped size) — re-encode to JPEG for Hugo.
+    # The database serves the photo only while the member is listed. It is
+    # already normalized (WebP, longest side capped), so keep its bytes as
+    # they are: every re-encode here would only lose quality. Hugo resizes
+    # it for the cards at build time.
     if person.get("has_photo"):
         try:
             r = requests.get(f"{API_URL}/people/public/{person['id']}/photo", timeout=60)
             r.raise_for_status()
-            img = Image.open(BytesIO(r.content)).convert("RGB")
-            dest = f"{person_path}featured.jpg"
-            img.save(dest, "JPEG", quality=90)
-            resizePhotos.process_image(dest)
+            img = Image.open(BytesIO(r.content))
+            img.verify()  # refuse a truncated or non-image response
+            ext = {"WEBP": "webp", "JPEG": "jpg", "PNG": "png"}.get(img.format)
+            if ext is None:
+                raise ValueError(f"unexpected image format {img.format}")
+            with open(f"{person_path}featured.{ext}", "wb") as f:
+                f.write(r.content)
             return
         except Exception as e:
             print(f"Failed to retrieve database photo for {fname}: {e}")
-
-    photos = [p for p in sorted(glob.glob(f"saved_photos/{fname}.*")) if not p.endswith(".tmp")]
-    if photos:
-        extension = photos[0].split(".")[-1]
-        dest = f"{person_path}featured.{extension}"
-        shutil.copy(photos[0], dest)
-        if extension.lower() == "mpo":
-            resizePhotos.convert_mpo_to_jpeg(Path(dest))
-            dest = f"{person_path}featured.jpg"
-        elif extension.lower() in ("heif", "heic"):
-            resizePhotos.convert_heic_to_png(Path(dest))
-            dest = f"{person_path}featured.png"
-        resizePhotos.process_image(dest)
-        return
 
     shutil.copy("featured.png", f"{person_path}featured.png")
 
@@ -175,7 +173,7 @@ career_counters["Other"] = stats["total"] - sum(career_counters.values())
 for person in people:
 
     if not person.get("institution"):
-        print(f"Skipping {person['name']}: no current institution in the database")
+        print(f"Skipping {getName(person)}: no current institution in the database")
         continue
 
     # Put data in paths based on the person's name
@@ -192,7 +190,7 @@ for person in people:
     external_url = getOrcidURL(person)
     with open(f"{person_path}index.md", "w") as f:
         f.write("---\n")
-        f.write(f"title: {person['name']}\n")
+        f.write(f"title: {getName(person)}\n")
         if external_url:
             f.write(f"externalUrl: {external_url}\n")
         f.write(f"summary: {position}, {area}\n" if area else f"summary: {position}\n")
