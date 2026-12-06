@@ -4,6 +4,10 @@ cascade:
   showReadingTime: false
 ---
 
+## Report
+
+The study group's report, [Report of the National Lab Accelerator Study Group for a Muon Collider](https://arxiv.org/abs/2611.06680), is on the arXiv.
+
 ## Charge to the National Lab Accelerator Study Group for a Muon Collider
 
 The purpose of this study group is to:
@@ -19,7 +23,7 @@ The group is not tasked with developing a full collider concept or roadmap, but 
 
 Strong emphasis should be placed on coordination across U.S. national labs, as well as alignment with international efforts, to ensure that the U.S. program is both complementary and high impact in the global context.
 
-The study group is expected to deliver a written report by July 1, 2026.
+The study group delivered its report on November 4, 2026.
 
 ## Membership
 
