@@ -243,3 +243,21 @@ html.dark :is(.cc-card, .cc-step, .cc-wg-card, .cc-note, .cc-faq) a:not(.cc-btn)
 /* - Phone header icons are 16-18px; give them a 32px touch area without
      moving them. */
 #search-button-mobile, #appearance-switcher-mobile, #menu-button > div { padding: 8px; margin: -8px; }
+
+/* Table of contents scrollbar (the People page's list of institutions).
+   The theme's scrollbar-thin classes aren't in its compiled CSS, so the list
+   got the default thick grey bar on a black track; the theme's script also
+   forces overflow-y: scroll, which shows the track even when nothing
+   scrolls. Thin, rounded, translucent thumb on no track instead. */
+#TOCView {
+  overflow-y: auto !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--color-neutral-400), .45) transparent;
+}
+html.dark #TOCView { scrollbar-color: rgba(var(--color-neutral-300), .35) transparent; }
+#TOCView::-webkit-scrollbar { width: 6px; }
+#TOCView::-webkit-scrollbar-track { background: transparent; }
+#TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-400), .45); border-radius: 999px; }
+#TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-400), .7); }
+html.dark #TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-300), .35); }
+html.dark #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-300), .6); }
