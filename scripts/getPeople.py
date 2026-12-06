@@ -7,10 +7,10 @@ database serves only members who are active AND consented to being listed
 publicly (and only their public photo), so nobody who opted out can appear
 here — don't work around it by hand-editing the generated files.
 
-Photos come only from the database, stored exactly as it serves them (WebP,
-already normalized) so they are never re-compressed here. A member without a
-database photo gets the default featured.png; the old saved_photos/ folder is
-no longer used.
+Photos are not downloaded: each member's page gets a `photo:` URL pointing at
+the database's public photo endpoint, which the card loads directly. Members
+without a database photo get the default image (assets/images/
+people-default.png) from the card template.
 
 Run `python getPeople.py` from within the scripts directory.
 """
@@ -21,10 +21,8 @@ import os
 import re
 import shutil
 import sys
-from io import BytesIO
 
 import requests
-from PIL import Image
 
 # Path options
 API_URL = os.environ.get("USMCCDB_API", "https://db.muoncollider.us/api/v1")
@@ -101,32 +99,12 @@ def getFname(person):
     return re.sub(r'[^\w.-]', '', person["name"].replace(" ", ""))
 
 
-def getPhoto(person, fname, person_path):
-    """Put featured.<ext> in the person's folder: the database photo if the
-    member has one, otherwise the default image."""
-    if glob.glob(f"{person_path}featured.*"):
-        return
-
-    # The database serves the photo only while the member is listed. It is
-    # already normalized (WebP, longest side capped), so keep its bytes as
-    # they are: every re-encode here would only lose quality. Hugo resizes
-    # it for the cards at build time.
-    if person.get("has_photo"):
-        try:
-            r = requests.get(f"{API_URL}/people/public/{person['id']}/photo", timeout=60)
-            r.raise_for_status()
-            img = Image.open(BytesIO(r.content))
-            img.verify()  # refuse a truncated or non-image response
-            ext = {"WEBP": "webp", "JPEG": "jpg", "PNG": "png"}.get(img.format)
-            if ext is None:
-                raise ValueError(f"unexpected image format {img.format}")
-            with open(f"{person_path}featured.{ext}", "wb") as f:
-                f.write(r.content)
-            return
-        except Exception as e:
-            print(f"Failed to retrieve database photo for {fname}: {e}")
-
-    shutil.copy("featured.png", f"{person_path}featured.png")
+# The card photo is loaded straight from the database's public photo
+# endpoint, so photos are never copied into this repository. The database
+# serves it only while the member is listed, already sized for the cards
+# (WebP, at most 600px on the longest side).
+def getPhotoURL(person):
+    return f"{API_URL}/people/public/{person['id']}/photo" if person.get("has_photo") else None
 
 
 # Get data and list of institutes and sort alphabetically
@@ -186,7 +164,6 @@ for person in people:
     if not os.path.exists(person_path): os.mkdir(person_path)
     print("Adding", fname)
 
-    getPhoto(person, fname, person_path)
     listed += 1
 
     # Create index file with all the person's info
@@ -198,6 +175,9 @@ for person in people:
         f.write(f"title: {getName(person)}\n")
         if external_url:
             f.write(f"externalUrl: {external_url}\n")
+        photo_url = getPhotoURL(person)
+        if photo_url:
+            f.write(f"photo: {photo_url}\n")
         f.write(f"summary: {position}, {area}\n" if area else f"summary: {position}\n")
         f.write(f"type: {getInstTag(person['institution'])}\n")
         #f.write("showHero: true\n")
