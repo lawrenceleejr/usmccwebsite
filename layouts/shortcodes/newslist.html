@@ -1,0 +1,26 @@
+{{- /* Compact news list: small thumbnail, headline, date, and a summary
+       clamped to a few lines, so long summaries never stretch an item.
+       Usage: {{< newslist limit=3 lines=2 title="News" >}}
+       Items are the press_items pages, newest first. */ -}}
+{{- $limit := int (.Get "limit" | default 3) -}}
+{{- $lines := int (.Get "lines" | default 2) -}}
+{{- with .Get "title" }}<h2>{{ . }}</h2>{{ end }}
+{{- $items := sort (where site.RegularPages "Type" "press_items") "Date" "desc" }}
+<ul class="cc-news" style="--cc-news-lines: {{ $lines }};">
+{{- range first $limit $items }}
+  {{- $url := .Params.externalUrl | default .RelPermalink }}
+  <li class="cc-news-item">
+    <a class="cc-news-thumb" href="{{ $url }}" tabindex="-1" aria-hidden="true">
+      {{- with .Resources.GetMatch "*feature*" }}
+        {{- $img := . }}{{ if gt .Width 480 }}{{ $img = .Resize "480x webp q85" }}{{ end }}
+        <img src="{{ $img.RelPermalink }}" alt="" loading="lazy">
+      {{- end }}
+    </a>
+    <div class="cc-news-body">
+      <a class="cc-news-title" href="{{ $url }}">{{ .Title }}</a>
+      <div class="cc-news-date">{{ .Date.Format "January 2, 2006" }}</div>
+      <p class="cc-news-summary">{{ .Summary | plainify | htmlUnescape }}</p>
+    </div>
+  </li>
+{{- end }}
+</ul>
