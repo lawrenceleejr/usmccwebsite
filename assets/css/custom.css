@@ -223,6 +223,7 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
      panels are 4.0:1; primary-300 is 6.3:1. */
 html.dark :is(.toc-right, .toc-inside) a:not(.active),
 html.dark footer nav, html.dark footer nav a { color: rgb(var(--color-neutral-300)); }
+html.dark :is(.toc-right, .toc-inside) a.active { color: rgb(var(--color-primary-300)); }
 html.dark :is(.cc-card, .cc-step, .cc-wg-card, .cc-note, .cc-faq) a:not(.cc-btn) { color: rgb(var(--color-primary-300)); }
 
 /* - Keep running text to a comfortable line length (~72 characters). */
