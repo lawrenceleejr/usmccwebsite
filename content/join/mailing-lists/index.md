@@ -14,8 +14,8 @@ registering as a member puts you on them.
 
 ## usmcc-info
 
-An open list for anyone who wants to keep up with collaboration news without becoming a
-member.
+An open list for anyone who wants to keep up with collaboration news without necessarily
+becoming a member.
 
 <div class="cc-cta-row">
   <a class="cc-btn cc-btn-secondary" href="https://listserv.fnal.gov/scripts/wa.exe?SUBED1=usmcc-info&A=1">Subscribe to usmcc-info</a>
