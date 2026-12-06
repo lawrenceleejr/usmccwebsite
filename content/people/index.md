@@ -1,8 +1,8 @@
 ---
 title: Meet the members of the US Muon Collider Collaboration
 ---
-<div style="display: flex; gap: 3rem; text-align: center;">
-<div style="flex: 1;">
+<div class="people-charts">
+<div class="people-chart">
 Area
 {{< chart >}}
 type: 'pie',
@@ -33,7 +33,7 @@ data: {
 }
 {{< /chart >}}
 </div>
-<div style="flex: 1;">
+<div class="people-chart">
 Career Stage
 {{< chart >}}
 type: 'pie',

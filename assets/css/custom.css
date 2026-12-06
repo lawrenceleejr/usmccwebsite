@@ -35,3 +35,34 @@
   background-size:cover; 
   background-position:center;*/
 }
+
+/* People page: the two charts share a row while each has room for its
+   whole legend (Chart.js silently drops legend entries that don't fit) and
+   stack on phones. They shrink with the screen instead of forcing a sideways
+   scroll (a flex item won't shrink below its content without min-width: 0). */
+.people-charts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+.people-chart {
+  flex: 1 1 240px;
+  min-width: 0;
+  max-width: 340px;
+}
+
+/* People page on phones: smaller stacked charts, and the member cards two
+   to a row with a shorter photo. */
+@media (max-width: 639px) {
+  .people-chart {
+    max-width: 270px;
+  }
+  .people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .people-grid .thumbnail_card {
+    height: 140px;
+  }
+}
