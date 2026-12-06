@@ -206,7 +206,7 @@ for person in people:
 # Counts shown on the homepage and the People page. Members: all active
 # members, listed or not
 # (the anonymous stats endpoint). Institutions: those of listed members, the
-# same ones the People page and the Member Institutions map show. Listed:
+# same ones the People page groups members by. Listed:
 # members with a card on the People page.
 with open(stats_file, "w") as f:
     json.dump({"members": stats["total"], "institutions": len(institutions), "listed": listed}, f, indent=2)

@@ -10,8 +10,10 @@ collider at the 10 TeV scale, working with the
 
 Current estimates put technical readiness about 20 years away. The collaboration's job is to
 organize the US part of that program: connect the people doing the work, train new
-researchers, and make the case for the R&D in national planning. The National Academies'
-2025 report,
+researchers, and make the case for the R&D in national planning. The 2023 P5 report,
+[*Exploring the Quantum Universe*](https://arxiv.org/abs/2407.19176), recommended vigorous
+R&D toward a 10 TeV-scale collider and called the path toward a muon collider "our Muon
+Shot." The National Academies' 2025 report,
 [*Elementary Particle Physics: The Higgs and Beyond*](https://www.nationalacademies.org/read/28839/chapter/2),
 recommends that the US host the world's highest-energy particle collider around the middle
 of the century, sees a muon collider as the most likely candidate, and calls for an
@@ -28,14 +30,9 @@ immediate national muon collider R&D program.
 
 <div class="cc-cards">
   <a class="cc-card" href="/posts/accelerator/"><span class="cc-title">Accelerator</span><p>Cooling, magnets, RF, and targets, toward a demonstrator and a collider design.</p></a>
-  <a class="cc-card" href="/posts/detector/"><span class="cc-title">Detector</span><p>Detectors and reconstruction that work with the background from muon decays.</p></a>
-  <a class="cc-card" href="/posts/physics/"><span class="cc-title">Physics</span><p>The physics case at 10 TeV: the Higgs, dark matter, and new particles.</p></a>
+  <a class="cc-card" href="/posts/detector/"><span class="cc-title">Detector</span><p>Detector design and instrumentation R&amp;D to handle the unique muon collider environment.</p></a>
+  <a class="cc-card" href="/posts/physics/"><span class="cc-title">Physics</span><p>The physics case for 10 TeV: the Higgs, dark matter, and probing new physics.</p></a>
   <a class="cc-card" href="/posts/reconstruction/"><span class="cc-title">Software</span><p>Shared simulation and reconstruction tools, including responsible and forward-looking use of AI-assisted methods for fast simulation, event reconstruction, and accelerator and detector design.</p></a>
-</div>
-
-<div class="cc-note">
-This page is a summary. The formal statement of the collaboration's purpose and rules is the
-<a href="https://drive.google.com/file/d/1y5Z5OHoUTwrPT8yMk7YV4Ch98EswjqoJ/view?usp=share_link">charter</a>.
 </div>
 
 <div class="cc-cta-row">

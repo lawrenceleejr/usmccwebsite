@@ -3,10 +3,10 @@ title: "Governance"
 layout: simple
 ---
 
-The collaboration is led by a team elected by its members, with advice from an appointed
-Leadership Strategy Group. The
+The collaboration is led by a team elected by its members, with guidance from an appointed
+Leadership Strategy Group. Our
 [charter](https://drive.google.com/file/d/1y5Z5OHoUTwrPT8yMk7YV4Ch98EswjqoJ/view?usp=share_link)
-sets out the collaboration's scope, membership rules, and elections.
+defines the collaboration's scope, membership rules, and elections.
 
 ## Leadership
 

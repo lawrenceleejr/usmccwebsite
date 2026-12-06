@@ -162,13 +162,6 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-paper-meta { display: block; font-size: .85rem; color: var(--cc-muted); }
 .cc-feed-status { font-size: .9rem; color: var(--cc-muted); }
 
-/* Member institutions by region and state */
-.cc-region { margin: 1.1rem 0; }
-.cc-region-name { font-size: .8rem; text-transform: uppercase; letter-spacing: .07em; color: var(--cc-muted); margin: 0 0 .5rem !important; font-weight: 700; }
-.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .3rem .75rem; margin: .4rem 0 0 !important; font-size: .9rem; line-height: 1.45; }
-.cc-states dt, .cc-states dd { margin: 0 !important; padding: 0 !important; }
-.cc-states dt { font-weight: 700; color: var(--cc-muted); }
-
 /* Governance page leadership cards: Chair and Vice Chair centered on the
    first row, the rest below, all the same card width. Two per row on phones. */
 .leadership-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: .3rem; }
@@ -237,9 +230,40 @@ html.dark :is(.toc-right, .toc-inside) a.active { color: rgb(var(--color-primary
 html.dark :is(.cc-card, .cc-step, .cc-wg-card, .cc-note, .cc-faq) a:not(.cc-btn) { color: rgb(var(--color-primary-300)); }
 
 /* - Keep running text to a comfortable line length (~72 characters). */
-.prose :where(p, ul, ol, dl, details, blockquote):not(.cc-papers, .cc-news, .cc-states) { max-width: 72ch; }
+.prose :where(p, ul, ol, dl, details, blockquote):not(.cc-papers, .cc-news) { max-width: 72ch; }
 .prose .cc-lead { max-width: none; }
 
 /* - Phone header icons are 16-18px; give them a 32px touch area without
      moving them. */
 #search-button-mobile, #appearance-switcher-mobile, #menu-button > div { padding: 8px; margin: -8px; }
+
+/* Table of contents scrollbar (the People page's list of institutions).
+   The theme's scrollbar-thin classes aren't in its compiled CSS, so the list
+   got the default thick grey bar on a black track; the theme's script also
+   forces overflow-y: scroll, which shows the track even when nothing
+   scrolls. Thin, rounded, translucent thumb on no track instead. */
+#TOCView {
+  overflow-y: auto !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--color-neutral-400), .45) transparent;
+}
+html.dark #TOCView { scrollbar-color: rgba(var(--color-neutral-300), .35) transparent; }
+#TOCView::-webkit-scrollbar { width: 6px; }
+#TOCView::-webkit-scrollbar-track { background: transparent; }
+#TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-400), .45); border-radius: 999px; }
+#TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-400), .7); }
+html.dark #TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-300), .35); }
+html.dark #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-300), .6); }
+
+/* Menu links to other sites (Membership database, Indico) get a small ↗,
+   desktop dropdowns and the phone menu alike. The arrow is hidden from
+   screen readers (the "/ ''" alt text). */
+.menuhide a[target="_blank"] p:not(:empty)::after,
+#menu-wrapper a[target="_blank"] p:not(:empty)::after {
+  content: "\2197";
+  content: "\2197" / "";
+  display: inline-block;
+  margin-left: .3em;
+  font-size: .8em;
+  opacity: .7;
+}
