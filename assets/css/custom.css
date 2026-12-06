@@ -53,8 +53,12 @@
   max-width: 340px;
 }
 
-/* People cards on phones: two to a row, with a shorter photo. */
+/* People page on phones: smaller stacked charts, and the member cards two
+   to a row with a shorter photo. */
 @media (max-width: 639px) {
+  .people-chart {
+    max-width: 270px;
+  }
   .people-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
