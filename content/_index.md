@@ -23,7 +23,6 @@ scientists.
 <div class="cc-stats">
   <div><div class="cc-stat-num">{{< members "members" >}}</div><div class="cc-stat-label">Members</div></div>
   <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>
-  <div><div class="cc-stat-num">10 TeV</div><div class="cc-stat-label">Collision energy</div></div>
 </div>
 
 ## Research areas
