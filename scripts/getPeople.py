@@ -173,6 +173,7 @@ career_counters = {
 career_counters["Other"] = stats["total"] - sum(career_counters.values())
 
 # Loop over people
+listed = 0  # members with a card on the page
 for person in people:
 
     if not person.get("institution"):
@@ -186,6 +187,7 @@ for person in people:
     print("Adding", fname)
 
     getPhoto(person, fname, person_path)
+    listed += 1
 
     # Create index file with all the person's info
     position = getPosition(person)
@@ -201,11 +203,13 @@ for person in people:
         #f.write("showHero: true\n")
         f.write("---\n")
 
-# Counts shown on the homepage. Members: all active members, listed or not
+# Counts shown on the homepage and the People page. Members: all active
+# members, listed or not
 # (the anonymous stats endpoint). Institutions: those of listed members, the
-# same ones the People page and the Member Institutions map show.
+# same ones the People page and the Member Institutions map show. Listed:
+# members with a card on the People page.
 with open(stats_file, "w") as f:
-    json.dump({"members": stats["total"], "institutions": len(institutions)}, f, indent=2)
+    json.dump({"members": stats["total"], "institutions": len(institutions), "listed": listed}, f, indent=2)
     f.write("\n")
 
 # Create main index file for ultimate site
@@ -216,6 +220,11 @@ with open(output_file, "w") as f:
     #f.write("layout: simple\n")
     f.write("---\n")
 
+    f.write('<div class="cc-stats">\n')
+    f.write('  <div><div class="cc-stat-num">{{< members "members" >}}</div><div class="cc-stat-label">Members</div></div>\n')
+    f.write('  <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>\n')
+    f.write('</div>\n\n')
+    f.write('The {{< members "listed" >}} members below have chosen to be listed publicly; the counts and charts cover all members.\n\n')
     f.write('<div class="people-charts">\n')
     f.write('<div class="people-chart">\n')
     f.write('Area\n')
@@ -282,9 +291,9 @@ with open(output_file, "w") as f:
     f.write('</div>\n')
     f.write('</div>\n')
 
-    f.write("\n\nIf you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fnal.gov).")
+    f.write("\n\nTo join the collaboration, [register in the membership database](https://db.muoncollider.us/register).")
     for inst in institutions:
         f.write("\n\n")
         f.write(f"## {inst}\n")
         f.write(f'{{{{< people limit=2000 title=" " cardView=true where="Type" value="{getInstTag(inst)}" >}}}}\n')
-    f.write("\n\nIf you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fnal.gov).")
+    f.write("\n\nTo join the collaboration, [register in the membership database](https://db.muoncollider.us/register).")
