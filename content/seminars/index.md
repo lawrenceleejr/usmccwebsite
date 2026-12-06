@@ -7,7 +7,7 @@ layout: simple
 
 *Worlds Collide: Interdisciplinary Considerations for a Future Muon Collider* meets on
 Wednesdays at 2:00 PM Eastern on Zoom. Speakers come from inside and outside particle
-physics and cover topics such as energy supply, science communication and the history of big
+physics and cover topics such as energy supply, science communication, and the history of big
 science projects. Anyone can attend.
 
 <div class="cc-cta-row">
@@ -33,6 +33,6 @@ The [Resources](/resources/) page has more overview talks and papers.
 
 ## Inviting a speaker
 
-To request a muon collider speaker for a colloquium, seminar or conference, contact the
+To request a muon collider speaker for a colloquium, seminar, or conference, contact the
 [Speakers Committee](mailto:usmcc-speakers@fnal.gov). The [Contact](/contact/) page lists
 US-based speakers.

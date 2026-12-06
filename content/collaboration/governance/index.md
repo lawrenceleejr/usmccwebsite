@@ -6,7 +6,7 @@ layout: simple
 The collaboration is led by a team elected by its members, with advice from an appointed
 Leadership Strategy Group. The
 [charter](https://drive.google.com/file/d/1y5Z5OHoUTwrPT8yMk7YV4Ch98EswjqoJ/view?usp=share_link)
-sets out the collaboration's scope, membership rules and elections.
+sets out the collaboration's scope, membership rules, and elections.
 
 ## Leadership
 

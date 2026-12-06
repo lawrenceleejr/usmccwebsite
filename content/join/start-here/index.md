@@ -15,6 +15,6 @@ This page is for students and researchers who are new to muon colliders.
 ## Background reading
 
 - [Why a muon collider?](/posts/why/), the overall case.
-- The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/) and [software](/posts/reconstruction/). The software page links to the simulation tools and tutorials.
+- The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/), and [software](/posts/reconstruction/). The software page links to the simulation tools and tutorials.
 - [Common questions](/misconceptions/) about muon colliders, including radiation and the detector shielding.
-- [Resources](/resources/): overview talks, papers and reports.
+- [Resources](/resources/): overview talks, papers, and reports.

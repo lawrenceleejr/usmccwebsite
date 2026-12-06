@@ -46,6 +46,6 @@ US soil.
 
 ## More
 
-- The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/) and [software](/posts/reconstruction/).
+- The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/), and [software](/posts/reconstruction/).
 - [Common questions](/misconceptions/) about muon colliders.
 - [How to join](/join/) the collaboration.

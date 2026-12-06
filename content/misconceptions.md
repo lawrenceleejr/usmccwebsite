@@ -46,10 +46,10 @@ question isn't here, [email us](mailto:usmcc-coord@fnal.gov).
   <summary>Muons decay in about two microseconds. Is that a problem?</summary>
   <div class="cc-faq-body">
     <p>It is the main technical challenge. A muon at rest lives about 2.2 microseconds, so
-    the beam has to be produced, cooled and accelerated very quickly. Once the muons are at
+    the beam has to be produced, cooled, and accelerated very quickly. Once the muons are at
     high energy, time dilation extends their lifetime enough for them to circulate for
     about a thousand turns in the collider ring before decaying. Recent progress on
-    ionization cooling, fast-ramping magnets and high-field magnets is what makes this look
+    ionization cooling, fast-ramping magnets, and high-field magnets is what makes this look
     achievable.</p>
   </div>
 </details>

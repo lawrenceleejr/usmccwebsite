@@ -6,26 +6,31 @@ layout: simple
 The US Muon Collider Collaboration coordinates US research and development toward a muon
 collider at the 10 TeV scale, working with the
 [International Muon Collider Collaboration (IMCC)](/otherorgs/imcc/) and the
-[national lab study group](/otherorgs/nationallabstudygroup/).
+[National Lab Study Group](/otherorgs/nationallabstudygroup/).
 
 Current estimates put technical readiness about 20 years away. The collaboration's job is to
 organize the US part of that program: connect the people doing the work, train new
-researchers, and make the case for the R&D in national planning.
+researchers, and make the case for the R&D in national planning. The National Academies'
+2025 report,
+[*Elementary Particle Physics: The Higgs and Beyond*](https://www.nationalacademies.org/read/28839/chapter/2),
+recommends that the US host the world's highest-energy particle collider around the middle
+of the century, sees a muon collider as the most likely candidate, and calls for an
+immediate national muon collider R&D program.
 
 ## Goals
 
-- Coordinate US work on the accelerator, detector, physics and software.
-- Carry out the muon collider R&D recommended by the 2023 P5 report, and argue for continued support for it.
+- Coordinate US work on the accelerator, detector, physics, and software.
+- Carry out the muon collider R&D recommended by the 2023 P5 report and the 2025 National Academies EPP report, and advocate for continued support for it.
 - Study a collider sited at Fermilab, building on planned upgrades to its proton complex.
-- Bring in and train students and early-career researchers.
+- Train students and early-career researchers.
 
 ## Research areas
 
 <div class="cc-cards">
-  <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>Cooling, magnets, RF and targets, toward a demonstrator and a collider design.</p></a>
+  <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>Cooling, magnets, RF, and targets, toward a demonstrator and a collider design.</p></a>
   <a class="cc-card" href="/posts/detector/"><h4>Detector</h4><p>Detectors and reconstruction that work with the background from muon decays.</p></a>
-  <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>The physics case at 10 TeV: the Higgs, dark matter and new particles.</p></a>
-  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Shared simulation and reconstruction tools.</p></a>
+  <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>The physics case at 10 TeV: the Higgs, dark matter, and new particles.</p></a>
+  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Shared simulation and reconstruction tools, with AI and machine learning used throughout: fast simulation, event reconstruction, and optimization of the accelerator and detector designs.</p></a>
 </div>
 
 <div class="cc-note">

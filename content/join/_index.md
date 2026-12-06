@@ -4,7 +4,7 @@ layout: simple
 ---
 
 Membership in the USMCC is free and open to anyone working on, or interested in working on,
-a muon collider. Members come from theory, experiment and accelerator physics, and from all
+a muon collider. Members come from theory, experiment, and accelerator physics, and from all
 career stages. You don't need prior experience with muon colliders.
 
 ## How to join

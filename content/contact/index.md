@@ -11,7 +11,7 @@ For questions about the collaboration or the muon collider effort, email the coo
 team at [usmcc-coord@fnal.gov](mailto:usmcc-coord@fnal.gov). To become a member, see
 [How to join](/join/).
 
-The elected leadership, the organization chart and the Leadership Strategy Group are on the
+The elected leadership, the organization chart, and the Leadership Strategy Group are on the
 [Governance](/collaboration/governance/) page. Members are listed on the
 [People](/people/) page.
 
