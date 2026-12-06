@@ -14,7 +14,7 @@ The current leadership was elected in August 2025. It is the collaboration's fir
 leadership; before that, an interim Coordinating Committee led the effort from the 2021
 Snowmass process onward.
 
-{{< people limit=20 title=" " cardView=true where="Type" value="leadership" >}}
+{{< leadership >}}
 
 ## Organization chart
 

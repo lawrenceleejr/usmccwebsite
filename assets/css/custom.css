@@ -145,6 +145,18 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-states dt, .cc-states dd { margin: 0 !important; padding: 0 !important; }
 .cc-states dt { font-weight: 700; opacity: .7; }
 
+/* Governance page leadership cards: Chair and Vice Chair centered on the
+   first row, the rest below, all the same card width. Two per row on phones. */
+.leadership-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: .3rem; }
+@media (min-width: 640px) {
+  .leadership-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .leadership-grid.leadership-top { grid-template-columns: repeat(2, calc((100% - 3 * .3rem) / 4)); justify-content: center; }
+  .leadership-grid .thumbnail_card { height: 180px; }
+}
+@media (max-width: 639px) {
+  .leadership-grid .thumbnail_card { height: 140px; }
+}
+
 /* People page: the two charts share a row while each has room for its
    whole legend (Chart.js silently drops legend entries that don't fit) and
    stack on phones. They shrink with the screen instead of forcing a sideways
