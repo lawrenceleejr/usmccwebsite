@@ -8,6 +8,7 @@ layout: simple
 <!-- Add featured papers to the top of this list by hand:
      - [Title](link), short description or venue -->
 
+- [Muon Collider: Towards the Energy Frontier](https://arxiv.org/abs/2611.22982), Palmer, Schulte, and Shiltsev (2026)
 - [Input to the SCAC Facilities Subcommittee from the U.S. Muon Collider Collaboration](https://arxiv.org/abs/2609.37117), Jindariani et al. (2026)
 - [The Forward Neutrino Flux and its Secondaries at a 10 TeV Muon Collider](https://arxiv.org/abs/2608.02718), Choi, Hostert, Li, and Liu (2026)
 - [MAIA: A new detector concept for a 10 TeV muon collider](https://arxiv.org/abs/2502.00181), Bell et al. (2025)
