@@ -74,7 +74,7 @@ See the [Papers](/papers/) page for featured papers and a live feed of new muon 
 
 {{< assetlink src="images/fermilab-site-muon-collider.png" text="Muon collider on the Fermilab site" >}} (PNG, 3840 × 2560, 7.6 MB) - render of muon collider rings inside the Fermilab site boundary. Credit: Lawrence Lee (University of Tennessee, Knoxville)
 
-[MAIA wallpaper pack](https://www.dropbox.com/scl/fi/4r90rpv1w6kwl8lfshoim/MAIA_WallpaperPack_260930.zip?rlkey=h2ssccxzetjufr67zig18waw9&dl=1) (zip, 102 MB) - 11 renders of the MAIA detector concept with simulated muon collider events, 3840 × 2160
+[MAIA wallpaper pack](https://www.dropbox.com/scl/fi/4r90rpv1w6kwl8lfshoim/MAIA_WallpaperPack_260930.zip?rlkey=h2ssccxzetjufr67zig18waw9&dl=1) (zip, 102 MB) - 11 renders of the [MAIA detector concept](https://arxiv.org/abs/2502.00181) with simulated muon collider events, 3840 × 2160. Renderings by Lawrence Lee (University of Tennessee, Knoxville), made in Blender
 
 ![One of the MAIA wallpapers: a cutaway render of the MAIA detector](maia_wallpaper_preview.jpg)
 
