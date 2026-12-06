@@ -10,11 +10,12 @@ This script will add new items/overwrite things in the `content/all_people`
 directory, and remake the `people/index.md` file. None of these should be
 manually edited given this fact.
 
-Photos come only from the database, saved byte-for-byte as it serves them
-(no re-compression), and Hugo resizes them for the cards. A member without a
-database photo gets the default `featured.png`: to give someone a photo (or a
-better one), upload it to their record in the database, not to this
-repository. The `saved_photos/` folder is no longer read by the script.
+Photos are not stored in this repository. Each member's page gets a `photo:`
+URL pointing at the database's public photo endpoint
+(`/api/v1/people/public/<id>/photo`), and the card loads it directly, so a new
+or removed photo shows up immediately. A member without a database photo gets
+the default image, `assets/images/people-default.png`. To give someone a photo
+(or a better one), upload it to their record in the database.
 
 A member whose career stage is "other" is shown with the position they
 entered themselves (the database's professional title, e.g. "Lab Emeritus")

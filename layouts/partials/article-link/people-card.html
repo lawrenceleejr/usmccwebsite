@@ -10,6 +10,11 @@
 {{ end }}
     <div class="min-h-full border border-neutral-200 dark:border-neutral-700 border-2 rounded overflow-hidden shadow-2xl relative">
 
+      {{/* A `photo:` URL (People page members: the membership database's public
+           photo endpoint) is loaded directly, lazily, and cropped to the card. */}}
+      {{- with .Params.photo }}
+      <img class="w-full thumbnail_card sm:thumbnail_card nozoom" src="{{ . }}" alt="" loading="lazy" decoding="async" style="object-fit:cover; object-position:center; margin:0;">
+      {{- else }}
       {{- with $.Params.images -}}
       {{- range first 6 . }}
       <meta property="og:image" content="{{ . | absURL }}" />{{ end -}}
@@ -22,6 +27,7 @@
       {{ $featured = resources.GetRemote $url }}
       {{ end }}
       {{- if not $featured }}{{ with .Site.Params.defaultFeaturedImage }}{{ $featured = resources.Get . }}{{ end }}{{ end -}}
+      {{- if and (not $featured) (eq .Section "all_people") }}{{ $featured = resources.Get "images/people-default.png" }}{{ end -}}
       {{ if .Params.hideFeatureImage }}{{ $featured = false }}{{ end }}
       {{- with $featured -}}
       {{ if or $disableImageOptimization (strings.HasSuffix $featured ".svg")}}
@@ -41,6 +47,7 @@
       <meta property="og:image" content="{{ index . 0 | absURL }}" />{{ end -}}
       {{- end -}}
       {{- end -}}
+      {{- end }}
 
 
       {{ if and .Draft .Site.Params.article.showDraftLabel }}
