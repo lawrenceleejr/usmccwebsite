@@ -6,10 +6,10 @@ layout: simple
 This page is for students and researchers who are new to muon colliders.
 
 <div class="cc-steps">
-  <div class="cc-step"><div class="cc-step-n">1</div><h4>Register</h4><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>.</p></div>
-  <div class="cc-step"><div class="cc-step-n">2</div><h4>Get the announcements</h4><p>The <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
-  <div class="cc-step"><div class="cc-step-n">3</div><h4>Go to a meeting</h4><p>Collaboration meetings and other events are listed on the <a href="/events/">Events</a> page and on <a href="https://indico.muoncollider.us/">Indico</a>. Past seminars and recorded talks are on the <a href="/seminars/">Seminars</a> page.</p></div>
-  <div class="cc-step"><div class="cc-step-n">4</div><h4>Pick an area</h4><p>Email <a href="mailto:usmcc-coord@fnal.gov">usmcc-coord@fnal.gov</a> with what you'd like to work on, and we'll put you in touch with people in that area.</p></div>
+  <div class="cc-step"><div class="cc-step-n">1</div><span class="cc-title">Register</span><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>.</p></div>
+  <div class="cc-step"><div class="cc-step-n">2</div><span class="cc-title">Get the announcements</span><p>The <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
+  <div class="cc-step"><div class="cc-step-n">3</div><span class="cc-title">Go to a meeting</span><p>Collaboration meetings and other events are listed on the <a href="/events/">Events</a> page and on <a href="https://indico.muoncollider.us/">Indico</a>. Past seminars and recorded talks are on the <a href="/seminars/">Seminars</a> page.</p></div>
+  <div class="cc-step"><div class="cc-step-n">4</div><span class="cc-title">Pick an area</span><p>Email <a href="mailto:usmcc-coord@fnal.gov">usmcc-coord@fnal.gov</a> with what you'd like to work on, and we'll put you in touch with people in that area.</p></div>
 </div>
 
 ## Background reading

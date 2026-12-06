@@ -28,10 +28,10 @@ scientists.
 ## Research areas
 
 <div class="cc-cards">
-  <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>The proton target, ionization cooling, magnets, RF, and fast acceleration of the muon beams.</p></a>
-  <a class="cc-card" href="/posts/detector/"><h4>Detector</h4><p>Detectors with precise timing that can pick out collisions from the background of muon decays.</p></a>
-  <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>What a 10 TeV collider could measure, from the Higgs self-coupling to dark matter.</p></a>
-  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Simulation and reconstruction tools shared across the collaboration, including responsible and forward-looking use of AI-assisted methods.</p></a>
+  <a class="cc-card" href="/posts/accelerator/"><span class="cc-title">Accelerator</span><p>The proton target, ionization cooling, magnets, RF, and fast acceleration of the muon beams.</p></a>
+  <a class="cc-card" href="/posts/detector/"><span class="cc-title">Detector</span><p>Detectors with precise timing that can pick out collisions from the background of muon decays.</p></a>
+  <a class="cc-card" href="/posts/physics/"><span class="cc-title">Physics</span><p>What a 10 TeV collider could measure, from the Higgs self-coupling to dark matter.</p></a>
+  <a class="cc-card" href="/posts/reconstruction/"><span class="cc-title">Software</span><p>Simulation and reconstruction tools shared across the collaboration, including responsible and forward-looking use of AI-assisted methods.</p></a>
 </div>
 
 ## Why a muon collider?
@@ -50,9 +50,9 @@ New members are welcome at any career stage, and you don't need to have worked o
 colliders before.
 
 <div class="cc-steps">
-  <div class="cc-step"><div class="cc-step-n">1</div><h4>Register</h4><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>. The USMCC office reviews new registrations.</p></div>
-  <div class="cc-step"><div class="cc-step-n">2</div><h4>Get the announcements</h4><p>The collaboration's <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
-  <div class="cc-step"><div class="cc-step-n">3</div><h4>Come to a meeting</h4><p>Collaboration meetings and other events are listed on the <a href="/events/">Events</a> page and on <a href="https://indico.muoncollider.us/">Indico</a>.</p></div>
+  <div class="cc-step"><div class="cc-step-n">1</div><span class="cc-title">Register</span><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>. The USMCC office reviews new registrations.</p></div>
+  <div class="cc-step"><div class="cc-step-n">2</div><span class="cc-title">Get the announcements</span><p>The collaboration's <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
+  <div class="cc-step"><div class="cc-step-n">3</div><span class="cc-title">Come to a meeting</span><p>Collaboration meetings and other events are listed on the <a href="/events/">Events</a> page and on <a href="https://indico.muoncollider.us/">Indico</a>.</p></div>
 </div>
 
 {{< list limit=3 where="Type" value="event_items_upcoming" title="Upcoming events" cardView=false >}}

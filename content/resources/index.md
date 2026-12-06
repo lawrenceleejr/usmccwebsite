@@ -77,10 +77,10 @@ See the [Papers](/papers/) page for featured papers and a live feed of new muon 
 ## Official USMCC logos
 
 {{< gallery >}}
-    <img src="USMCCLogo_white.png" class="grid-w25" />
-    <img src="USMCCLogo_black.png" class="grid-w25" />
-    <img src="USMCCLogo_color_white.png" class="grid-w25" />
-    <img src="USMCCLogo_color_black.png" class="grid-w25" />
-    <img src="USMCCLogo_fulltext.png" class="grid-w25" />
+    <img src="USMCCLogo_white.png" alt="USMCC logo, white" class="grid-w25" />
+    <img src="USMCCLogo_black.png" alt="USMCC logo, black" class="grid-w25" />
+    <img src="USMCCLogo_color_white.png" alt="USMCC logo, color with white text" class="grid-w25" />
+    <img src="USMCCLogo_color_black.png" alt="USMCC logo, color with black text" class="grid-w25" />
+    <img src="USMCCLogo_fulltext.png" alt="USMCC logo with the full collaboration name" class="grid-w25" />
 {{< /gallery >}}
 

@@ -21,7 +21,10 @@
                         {{ end }}
                     {{ end }}
                     {{ if $homepageImage }}
-                    <img class="w-full h-[1000px] object-cover m-0 nozoom" src="{{ $homepageImage.RelPermalink }}" role="presentation" style="margin: 0">
+                    {{/* Served as a 2400px-wide WebP: the source PNG is 13 MB. */}}
+                    {{ $heroImg := $homepageImage }}
+                    {{ if and (not $disableImageOptimization) (eq $homepageImage.ResourceType "image") (gt $homepageImage.Width 2400) }}{{ $heroImg = $homepageImage.Resize "2400x webp q80" }}{{ end }}
+                    <img class="w-full h-[1000px] object-cover m-0 nozoom" src="{{ $heroImg.RelPermalink }}" alt="" role="presentation" style="margin: 0">
                     <div
                         class="absolute inset-0 h-[1000px] bg-gradient-to-t from-neutral dark:from-neutral-800 to-transparent mix-blend-normal">
                     </div>
