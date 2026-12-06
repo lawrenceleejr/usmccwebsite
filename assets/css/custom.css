@@ -80,7 +80,8 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-stat-label { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin-top: .4rem; }
 
 /* Card grid */
-.cc-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.cc-cards { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; }
+@media (min-width: 640px) { .cc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .cc-card {
   display: block; padding: 1.1rem; border-radius: .6rem; border: 1px solid var(--cc-border);
   text-decoration: none !important; color: inherit !important; background: var(--cc-panel);
@@ -91,7 +92,12 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-card p { margin: 0 !important; font-size: .9rem; opacity: .8; }
 
 /* Numbered steps */
-.cc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+/* One row for three steps, two by two for four, stacked on phones */
+.cc-steps { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.25rem 0; }
+@media (min-width: 640px) {
+  .cc-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cc-steps:has(> :nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .cc-step { padding: 1.1rem; border-radius: .6rem; border: 1px solid var(--cc-border); background: var(--cc-panel); }
 .cc-step-n {
   display: inline-flex; align-items: center; justify-content: center;
