@@ -124,6 +124,14 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
 .cc-wg-card .cc-wg-meta { font-size: .82rem; opacity: .7; margin: 0 0 .5rem !important; }
 .cc-wg-card p { margin: .35rem 0 0 !important; font-size: .92rem; }
 
+/* Paper feed (Papers page) */
+.cc-papers { list-style: none; padding-left: 0 !important; margin: 1rem 0 !important; }
+.cc-papers li { margin: 0 0 .9rem !important; padding-left: 0 !important; }
+.cc-papers li::before { content: none !important; }
+.cc-paper-title { font-weight: 600; }
+.cc-paper-meta { display: block; font-size: .85rem; opacity: .75; }
+.cc-feed-status { font-size: .9rem; opacity: .8; }
+
 /* Member institutions by region and state */
 .cc-region { margin: 1.1rem 0; }
 .cc-region-name { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; opacity: .7; margin: 0 0 .5rem !important; font-weight: 700; }

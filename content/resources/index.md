@@ -32,6 +32,8 @@ title: Resources
 
 ## Overview Papers
 
+See the [Papers](/papers/) page for featured papers and a live feed of new muon collider papers.
+
 [Input from IMCC to the European Strategy Process](https://indico.cern.ch/event/1439855/contributions/6461618/)
 
 [Interim report for the International Muon Collider Collaboration](https://arxiv.org/abs/2407.12450)

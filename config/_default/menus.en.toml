@@ -89,10 +89,16 @@ pageRef = "posts/reconstruction"
 weight = 35
 
 [[main]]
+name = "Papers"
+parent = "science"
+pageRef = "papers"
+weight = 36
+
+[[main]]
 name = "Common questions"
 parent = "science"
 pageRef = "misconceptions"
-weight = 36
+weight = 37
 
 # ── Meetings ──────────────────────────────────────────────────────
 [[main]]
