@@ -20,7 +20,7 @@ layout: simple
 
 New muon collider papers on the arXiv, from
 [The Cross Section](https://leblanc-lab.github.io/thexsection/muon/), a feed set up by
-Matt LeBlanc. Each entry links to the paper on the arXiv and to a short summary. This list
+collaboration member Matt LeBlanc (Brown University). Each entry links to the paper on the arXiv and to a short summary. This list
 updates automatically; the full archive and an
 [RSS feed](https://leblanc-lab.github.io/thexsection/muon/feed.xml) are on The Cross
 Section.
