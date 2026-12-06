@@ -1,6 +1,7 @@
 ---
 title: "The IMCC"
 #summary: "The International Muon Collider Collaboration is hosted by CERN and is securing resources to complete a Muon Collider Design Study before the next European Strategy Report."
+showHero: false
 cascade:
   showReadingTime: false
 ---
