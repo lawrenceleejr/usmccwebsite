@@ -1,38 +1,60 @@
 ---
 title: "US Muon Collider Collaboration"
-description: "US Muon Collider Collaboration (USMCC) Information"
+description: "The US Muon Collider Collaboration (USMCC) coordinates US research toward a 10 TeV muon collider."
 showHero: true
 ---
 
-<!--{{< alert cardColor="#0052C5" iconColor="#FFE436" textColor="#ffffff" icon="circle-info" >}}
-Register now for the August US Muon Collider Collaboration meeting [**here**](https://indico.uchicago.edu/event/479/)!
-{{< /alert >}}-->
+<p class="cc-lead">
+The US Muon Collider Collaboration (USMCC) is a group of {{< members "members" >}}
+physicists and engineers at {{< members "institutions" >}} institutions working toward a
+10 TeV muon collider.
+</p>
 
-## Why a muon collider? 
+We work on the accelerator, the detector, the physics case, and the software, together with
+the [International Muon Collider Collaboration (IMCC)](/otherorgs/imcc/). Our members are
+at national labs, universities, and companies, and range from undergraduates to senior
+scientists.
 
-**A muon collider is the only near-future technology to allow exploration of the 10 TeV scale and beyond.**
+<div class="cc-cta-row cc-center">
+  <a class="cc-btn cc-btn-primary" href="/join/">Join the collaboration</a>
+  <a class="cc-btn cc-btn-secondary" href="/posts/why/">Why a muon collider?</a>
+</div>
 
-Exploration of the energy frontier has led to some of the most fundamental discoveries of the last century. To continue this exploration into the future, a paradigm shift is needed. We cannot simply build larger and larger versions of the same ee and pp machines: constraints from cost, available land, and energy efficiency put a cap on the reach of these machines. 
+<div class="cc-stats">
+  <div><div class="cc-stat-num">{{< members "members" >}}</div><div class="cc-stat-label">Members</div></div>
+  <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>
+</div>
 
-A muon collider is an affordable, compact, and energy efficient solution that provides the potential to explore energies well beyond the 10 TeV scale. But to realize this vision in the future, research and development is needed today. 
+## Research areas
 
-## Why now? 
+<div class="cc-cards">
+  <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>The proton target, ionization cooling, magnets, RF, and fast acceleration of the muon beams.</p></a>
+  <a class="cc-card" href="/posts/detector/"><h4>Detector</h4><p>Detectors with precise timing that can pick out collisions from the background of muon decays.</p></a>
+  <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>What a 10 TeV collider could measure, from the Higgs self-coupling to dark matter.</p></a>
+  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Simulation and reconstruction tools shared across the collaboration, including responsible and forward-looking use of AI-assisted methods.</p></a>
+</div>
 
-**Recent breakthroughs and the need for a global collider future make now the right time to act.**
+## Why a muon collider?
 
-Over the last decade, major developments in target technology, high field magnets, ionization cooling and precision timing detectors have turned a muon collider from a far-off dream to a tangible possibility. However, realization of such a collider still requires significant international R&D and demonstrator program stretching over the next 2 decades.
+A muon collider is the only near-future technology to allow exploration of the 10 TeV scale
+and beyond. Building larger versions of today's electron and proton colliders runs into
+limits of cost, available land, and energy efficiency. A muon collider can reach these
+energies in a much smaller ring, and planned upgrades to Fermilab's proton complex make a
+Fermilab site possible.
 
-Current estimates for the duration of the required R&D program aim for technical readiness to construct the machine in approximately 20 years, making a muon collider the fastest path to energies beyond the LHC. However adequate funding is necessary to maintain this plan and prevent loss in expertise and personnel. With dedicated R&D today, we can re-invigorate the US accelerator program, and inspire particle physicists for decades to come.
+[Read more about the science case](/posts/why/)
 
-Piggybacking off of planned upgrades for Fermilab's proton complex, there is an opportunity to build a Fermilab-sited muon collider, bringing the energy frontier back to US soil.
+## Get involved
 
+New members are welcome at any career stage, and you don't need to have worked on muon
+colliders before.
 
-<!-- Including posts summaries here -->
-{{< list limit=5 where="Type" value="posts" title="What's next?" >}}
+<div class="cc-steps">
+  <div class="cc-step"><div class="cc-step-n">1</div><h4>Register</h4><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>. The USMCC office reviews new registrations.</p></div>
+  <div class="cc-step"><div class="cc-step-n">2</div><h4>Get the announcements</h4><p>The collaboration's <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
+  <div class="cc-step"><div class="cc-step-n">3</div><h4>Come to a meeting</h4><p>Seminars and collaboration meetings are listed on <a href="https://indico.muoncollider.us/">Indico</a>.</p></div>
+</div>
 
+{{< list limit=3 where="Type" value="event_items_upcoming" title="Upcoming events" cardView=false >}}
 
-## How to get involved?
-
-**The international muon collider community is a rapidly growing group that enthusiastically welcomes new members.**
-
-The best way to get involved is to navigate to our [contact](contact/) page and reach out to the coordination mailing list, the co-chairs, or the person there who's most closely aligned with your interests. 
+{{< list limit=3 where="Type" value="press_items" title="News" cardView=false >}}

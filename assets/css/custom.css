@@ -32,9 +32,118 @@
   /*min-width: 300px;*/
   height: auto;
   /*background-repeat:no-repeat;
-  background-size:cover; 
+  background-size:cover;
   background-position:center;*/
 }
+
+/* ===================================================================
+
+   USMCC collaboration components (cc-*)
+   Reusable building blocks for the collaboration-focused pages. Uses the
+   USMCC brand palette (blue #0052C5, yellow #FFE436) with dark-mode overrides
+   via the theme's `html.dark` class. Kept in inline-safe CSS (not Tailwind
+   utilities) so it survives the content pipeline.
+   ========================================================================== */
+:root {
+  --cc-blue: #0052C5;
+  --cc-blue-dark: #0047ab;
+  --cc-yellow: #FFE436;
+  --cc-accent: #0052C5;
+  --cc-border: rgba(128, 128, 128, .3);
+  --cc-panel: rgba(127, 127, 127, .06);
+}
+html.dark {
+  --cc-accent: #7fb0ff;
+  --cc-border: rgba(255, 255, 255, .16);
+  --cc-panel: rgba(255, 255, 255, .05);
+}
+
+.cc-lead { font-size: 1.15rem; line-height: 1.6; }
+
+/* Call-to-action buttons */
+.cc-cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.75rem 0 .5rem; }
+.cc-cta-row.cc-center { justify-content: center; }
+.cc-btn {
+  display: inline-block; padding: .7rem 1.4rem; border-radius: .55rem;
+  font-weight: 700; text-decoration: none !important; font-size: 1.05rem;
+  transition: transform .08s ease, background .15s ease;
+}
+.cc-btn:hover { transform: translateY(-1px); }
+.cc-btn-primary { background: var(--cc-blue); color: #fff !important; box-shadow: 0 6px 20px rgba(0, 82, 197, .35); }
+.cc-btn-primary:hover { background: var(--cc-blue-dark); }
+.cc-btn-secondary { background: rgba(127, 127, 127, .10); color: inherit !important; border: 1px solid var(--cc-border); }
+html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
+
+/* Stat strip */
+.cc-stats { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1rem; margin: 2rem auto; max-width: 520px; text-align: center; }
+.cc-stat-num { font-size: 2.1rem; font-weight: 800; color: var(--cc-accent); line-height: 1; }
+.cc-stat-label { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin-top: .4rem; }
+
+/* Card grid */
+.cc-cards { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; }
+@media (min-width: 640px) { .cc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cc-card {
+  display: block; padding: 1.1rem; border-radius: .6rem; border: 1px solid var(--cc-border);
+  text-decoration: none !important; color: inherit !important; background: var(--cc-panel);
+  transition: border-color .15s, transform .08s;
+}
+.cc-card:hover { border-color: var(--cc-accent); transform: translateY(-2px); }
+.cc-card h4 { margin: .1rem 0 .4rem !important; font-size: 1.05rem; }
+.cc-card p { margin: 0 !important; font-size: .9rem; opacity: .8; }
+
+/* Numbered steps */
+/* One row for three steps, two by two for four, stacked on phones */
+.cc-steps { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.25rem 0; }
+@media (min-width: 640px) {
+  .cc-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cc-steps:has(> :nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.cc-step { padding: 1.1rem; border-radius: .6rem; border: 1px solid var(--cc-border); background: var(--cc-panel); }
+.cc-step-n {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--cc-yellow);
+  color: #111; font-weight: 800; font-size: .95rem; margin-bottom: .55rem;
+}
+.cc-step h4 { margin: .1rem 0 .35rem !important; font-size: 1rem; }
+.cc-step p { margin: 0 !important; font-size: .9rem; opacity: .85; }
+
+/* Callout / note box */
+.cc-note {
+  border-left: 4px solid var(--cc-accent); background: var(--cc-panel);
+  padding: .9rem 1.1rem; border-radius: .3rem; margin: 1.25rem 0;
+}
+
+/* FAQ (Common questions page) */
+.cc-faq { margin: 1.25rem 0; border: 1px solid var(--cc-border); border-radius: .6rem; overflow: hidden; }
+.cc-faq + .cc-faq { margin-top: .75rem; }
+.cc-faq summary { cursor: pointer; padding: 1rem 1.15rem; font-weight: 700; font-size: 1.08rem; list-style: none; background: var(--cc-panel); }
+.cc-faq summary::-webkit-details-marker { display: none; }
+.cc-faq summary::before { content: "＋"; color: var(--cc-accent); font-weight: 800; margin-right: .6rem; }
+.cc-faq[open] summary::before { content: "－"; }
+.cc-faq .cc-faq-body { padding: .25rem 1.15rem 1.1rem; }
+.cc-faq .cc-faq-body p { margin: .6rem 0 0 !important; }
+
+/* Info tiles (Mailing lists page) */
+.cc-wg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.cc-wg-card { padding: 1.15rem; border-radius: .6rem; border: 1px solid var(--cc-border); background: var(--cc-panel); }
+.cc-wg-card h4 { margin: 0 0 .35rem !important; font-size: 1.05rem; }
+.cc-wg-card .cc-wg-meta { font-size: .82rem; opacity: .7; margin: 0 0 .5rem !important; }
+.cc-wg-card p { margin: .35rem 0 0 !important; font-size: .92rem; }
+
+/* Paper feed (Papers page) */
+.cc-papers { list-style: none; padding-left: 0 !important; margin: 1rem 0 !important; }
+.cc-papers li { margin: 0 0 .9rem !important; padding-left: 0 !important; }
+.cc-papers li::before { content: none !important; }
+.cc-paper-title { font-weight: 600; }
+.cc-paper-meta { display: block; font-size: .85rem; opacity: .75; }
+.cc-feed-status { font-size: .9rem; opacity: .8; }
+
+/* Member institutions by region and state */
+.cc-region { margin: 1.1rem 0; }
+.cc-region-name { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; opacity: .7; margin: 0 0 .5rem !important; font-weight: 700; }
+.cc-states { display: grid; grid-template-columns: 2.2rem 1fr; gap: .3rem .75rem; margin: .4rem 0 0 !important; font-size: .9rem; line-height: 1.45; }
+.cc-states dt, .cc-states dd { margin: 0 !important; padding: 0 !important; }
+.cc-states dt { font-weight: 700; opacity: .7; }
 
 /* People page: the two charts share a row while each has room for its
    whole legend (Chart.js silently drops legend entries that don't fit) and

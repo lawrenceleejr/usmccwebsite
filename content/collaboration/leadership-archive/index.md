@@ -1,5 +1,8 @@
 ---
 title: Past Leadership
+layout: simple
+aliases:
+  - /contact/leadership_archive/
 #showHero: true 
 #heroStyle: background
 #layoutBackgroundHeaderSpace: false

@@ -16,6 +16,7 @@ Run `python getPeople.py` from within the scripts directory.
 """
 
 import glob
+import json
 import os
 import re
 import shutil
@@ -29,6 +30,8 @@ from PIL import Image
 API_URL = os.environ.get("USMCCDB_API", "https://db.muoncollider.us/api/v1")
 data_dir = "../content/all_people/"
 target_dir = "../content/people/"
+# Member and institution counts for the homepage ({{< members ... >}} shortcode)
+stats_file = "../data/members.json"
 
 # Run options
 hard_reset = True
@@ -197,6 +200,13 @@ for person in people:
         f.write(f"type: {getInstTag(person['institution'])}\n")
         #f.write("showHero: true\n")
         f.write("---\n")
+
+# Counts shown on the homepage. Members: all active members, listed or not
+# (the anonymous stats endpoint). Institutions: those of listed members, the
+# same ones the People page and the Member Institutions map show.
+with open(stats_file, "w") as f:
+    json.dump({"members": stats["total"], "institutions": len(institutions)}, f, indent=2)
+    f.write("\n")
 
 # Create main index file for ultimate site
 output_file = f"{target_dir}/index.md"

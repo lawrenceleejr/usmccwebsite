@@ -12,7 +12,7 @@ title: Resources
 
 [MuCol](https://mucol.web.cern.ch/) - European Design Study 
 
-[Common misconceptions](/misconceptions) - The facts around some frequently heard objections to muon colliders
+[Common questions](/misconceptions) - Answers to frequently asked questions and objections about muon colliders
 
 ## Overview Videos
 
@@ -31,6 +31,8 @@ title: Resources
 [Mark Palmer @ PSW](https://www.youtube.com/watch?v=p0qhQGLrujo)
 
 ## Overview Papers
+
+See the [Papers](/papers/) page for featured papers and a live feed of new muon collider papers.
 
 [Input from IMCC to the European Strategy Process](https://indico.cern.ch/event/1439855/contributions/6461618/)
 

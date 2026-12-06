@@ -6,7 +6,8 @@
 # "membership-updated" (sent by the database backend when a member is
 # approved or their listed info changes — see WEBSITE_REPO /
 # WEBSITE_DISPATCH_TOKEN in the USMCCDB README). It regenerates
-# content/all_people and content/people/index.md with scripts/getPeople.py,
+# content/all_people, content/people/index.md and the homepage counts in
+# data/members.json with scripts/getPeople.py,
 # pushes the result straight to main, and then kicks the Pages deploy —
 # a push made with the workflow's own token does not trigger the push
 # workflow by itself.
@@ -49,7 +50,7 @@ jobs:
       - name: Commit and push if anything changed
         id: push
         run: |
-          git add -A content/all_people content/people
+          git add -A content/all_people content/people data/members.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No membership changes."

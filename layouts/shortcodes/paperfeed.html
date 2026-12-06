@@ -1,0 +1,29 @@
+{{- /* Recent papers from an RSS feed in The Cross Section's format (Matt LeBlanc,
+       https://leblanc-lab.github.io/thexsection/). The list is rendered at build
+       time, so the page works without JavaScript, and the script below then
+       reloads it from the feed so it is current between site builds.
+       Usage: {{< paperfeed limit=25 >}} */ -}}
+{{- $url := .Get "url" | default "https://leblanc-lab.github.io/thexsection/muon/feed.xml" -}}
+{{- $limit := int (.Get "limit" | default 25) -}}
+{{- $site := "https://leblanc-lab.github.io/thexsection/muon/" -}}
+<div class="cc-feed" data-feed="{{ $url }}" data-limit="{{ $limit }}" data-site="{{ $site }}">
+  <ol class="cc-papers">
+  {{- with try (resources.GetRemote $url) -}}
+    {{- with .Err -}}
+      {{- warnf "paperfeed: could not fetch %s: %s" $url . -}}
+    {{- else with .Value -}}
+      {{- $items := (. | transform.Unmarshal).channel.item -}}
+      {{- range first $limit $items -}}
+        {{- $id := "" -}}{{- with .guid -}}{{- $id = replace (index . "#text") "arxiv:" "" -}}{{- end -}}
+        {{- $authors := "" -}}{{- with .creator -}}{{- $authors = index . "#text" -}}{{- end -}}
+        <li>
+          <a class="cc-paper-title" href="https://arxiv.org/abs/{{ $id }}">{{ .title }}</a>
+          <span class="cc-paper-meta">{{ with $authors }}{{ . }} · {{ end }}{{ (time .pubDate).Format "Jan 2, 2006" }} · arXiv:{{ $id }} · <a href="{{ .link }}">summary</a></span>
+        </li>
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  </ol>
+  <p class="cc-feed-status" hidden></p>
+</div>
+<script src="{{ (resources.Get "js/paperfeed.js" | minify | fingerprint).RelPermalink }}" defer></script>
