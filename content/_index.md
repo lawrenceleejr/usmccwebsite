@@ -32,7 +32,7 @@ scientists.
   <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>The proton target, ionization cooling, magnets, RF, and fast acceleration of the muon beams.</p></a>
   <a class="cc-card" href="/posts/detector/"><h4>Detector</h4><p>Detectors with precise timing that can pick out collisions from the background of muon decays.</p></a>
   <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>What a 10 TeV collider could measure, from the Higgs self-coupling to dark matter.</p></a>
-  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Simulation and reconstruction tools shared across the collaboration.</p></a>
+  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Simulation and reconstruction tools shared across the collaboration, with responsible, forward-looking AI-assisted methods.</p></a>
 </div>
 
 ## Why a muon collider?

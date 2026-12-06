@@ -30,7 +30,7 @@ immediate national muon collider R&D program.
   <a class="cc-card" href="/posts/accelerator/"><h4>Accelerator</h4><p>Cooling, magnets, RF, and targets, toward a demonstrator and a collider design.</p></a>
   <a class="cc-card" href="/posts/detector/"><h4>Detector</h4><p>Detectors and reconstruction that work with the background from muon decays.</p></a>
   <a class="cc-card" href="/posts/physics/"><h4>Physics</h4><p>The physics case at 10 TeV: the Higgs, dark matter, and new particles.</p></a>
-  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Shared simulation and reconstruction tools, with AI and machine learning used throughout: fast simulation, event reconstruction, and optimization of the accelerator and detector designs.</p></a>
+  <a class="cc-card" href="/posts/reconstruction/"><h4>Software</h4><p>Shared simulation and reconstruction tools, with responsible, forward-looking AI-assisted methods for fast simulation, event reconstruction, and accelerator and detector design.</p></a>
 </div>
 
 <div class="cc-note">
