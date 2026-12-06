@@ -1,0 +1,91 @@
+% USMCC document template (REVTeX 4.2)
+%
+% Build with:
+%   pdflatex usmcc_template
+%   bibtex   usmcc_template
+%   pdflatex usmcc_template
+%   pdflatex usmcc_template
+% or just upload the folder to Overleaf.
+%
+% Requires REVTeX 4.2 (TeX Live package "revtex"; included on Overleaf).
+
+\documentclass[
+ preprintnumbers,
+ amsmath,amssymb,
+ aps,
+]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{eso-pic}             % places the USMCC logo on the first page
+\usepackage{bm}
+\usepackage{subcaption}
+\usepackage[hidelinks]{hyperref}
+\usepackage[mathlines]{lineno}
+% \linenumbers                   % uncomment for line numbers while drafting
+
+% Author list helpers: \aff{n} marks an affiliation, \group{Heading}{names}
+% makes a titled block of names (e.g. Authors, Editors).
+\newcommand{\aff}[1]{\textsuperscript{#1}}
+\newcommand{\group}[2]{\textsc{\small #1}\\[1.5ex]
+  \parbox{0.9\textwidth}{\centering #2}}
+
+\begin{document}
+
+% The \rule leaves room at the top of the first page for the logo.
+\title{\texorpdfstring{\rule{0pt}{4.5cm}}{}%
+Document Title}
+
+\author{%
+  \group{Authors}{%
+    First Author\aff{1},
+    Second Author\aff{2},
+    Third Author\aff{1,2}} \\[3ex]
+  % Add more groups if needed, for example:
+  % \group{Editors}{%
+  %   Editor Name\aff{1}} \\[3ex]
+  \parbox{0.9\textwidth}{\centering\scriptsize
+    \aff{1}First Institution
+    \aff{2}Second Institution} \\[4ex]
+}
+
+\date{\today}
+
+\begin{abstract}
+A short summary of the document.
+\end{abstract}
+
+% USMCC logo in the top-right corner of the first page.
+\AddToShipoutPictureFG*{%
+  \put(\LenToUnit{\dimexpr\paperwidth-4.5cm\relax},
+       \LenToUnit{\dimexpr\paperheight-1.5cm\relax}){%
+    \raisebox{-\height}{\includegraphics[width=3cm]{USMCCLogo_color}}}}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+Text goes here. Cite references from \texttt{references.bib} like
+this~\cite{P5:2023wyd,NationalAcademiesofSciencesEngineeringandMedicine:2025bix}.
+
+\section{Section title}
+\label{sec:example}
+
+Put figure files in the \texttt{figures/} folder. Figure~\ref{fig:example}
+uses a placeholder image from the \texttt{mwe} package; replace it with your
+own file.
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=0.6\linewidth]{example-image}
+  \caption{Figure caption.}
+  \label{fig:example}
+\end{figure}
+
+\begin{acknowledgments}
+Acknowledgments go here.
+\end{acknowledgments}
+
+\bibliography{references}
+
+\end{document}
