@@ -18,21 +18,21 @@ elected team, succeeding the interim Coordinating Committee that guided the effo
 
 ## Organization chart
 
-<img id="usmcc-org-chart" src="/img/orgchart/USMCCOrgChart.webp" alt="USMCC organization chart" style="width:800px; max-width:100%;" />
+<img id="usmcc-org-chart" src="https://lawrenceleejr.github.io/USMCCOrgChart/light.webp" alt="USMCC organization chart" style="width:800px; max-width:100%;" />
 <script>
   (function() {
     var img = document.getElementById("usmcc-org-chart");
     function update() {
       img.src = document.documentElement.classList.contains("dark")
-        ? "/img/orgchart/USMCCOrgChartInv.webp"
-        : "/img/orgchart/USMCCOrgChart.webp";
+        ? "https://lawrenceleejr.github.io/USMCCOrgChart/dark.webp"
+        : "https://lawrenceleejr.github.io/USMCCOrgChart/light.webp";
     }
     update();
     new MutationObserver(update).observe(document.documentElement, { attributeFilter: ["class"] });
   })();
 </script>
 
-[Download the org chart (PDF)](/img/orgchart/USMCCOrgChart.pdf)
+Download: [PNG](https://lawrenceleejr.github.io/USMCCOrgChart/light.png) | [SVG](https://lawrenceleejr.github.io/USMCCOrgChart/light.svg)
 
 ## Leadership Strategy Group
 

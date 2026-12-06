@@ -1,8 +1,8 @@
 ---
 title: Meet the members of the US Muon Collider Collaboration
 ---
-<div style="display: flex; gap: 3rem; text-align: center;">
-<div style="flex: 1;">
+<div class="people-charts">
+<div class="people-chart">
 Area
 {{< chart >}}
 type: 'pie',
@@ -10,7 +10,7 @@ data: {
   labels: ['Accelerator', 'Experiment', 'Theory', 'Multiple', 'Other'],
   datasets: [{
 	label: '# of members',
-	data: [44, 156, 48, 30, 25],
+	data: [45, 168, 49, 21, 7],
 	backgroundColor: [
 	  'rgba(255, 99, 132, 0.2)',
 	  'rgba(255, 159, 64, 0.2)',
@@ -33,7 +33,7 @@ data: {
 }
 {{< /chart >}}
 </div>
-<div style="flex: 1;">
+<div class="people-chart">
 Career Stage
 {{< chart >}}
 type: 'pie',
@@ -41,7 +41,7 @@ data: {
   labels: ["Faculty", "Lab Scientist", "Grad Student", "Undergrad", "Postdoc", "Other"],
   datasets: [{
 	label: '# of members',
-	data: [113, 63, 35, 11, 41, 25],
+	data: [119, 78, 37, 10, 38, 8],
 	backgroundColor: [
 	  'rgba(255, 99, 132, 0.2)',
 	  'rgba(255, 159, 64, 0.2)',
@@ -105,12 +105,12 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="columbiauniversity" >}}
 
 
-## Cornell University
-{{< people limit=2000 title=" " cardView=true where="Type" value="cornelluniversity" >}}
+## East Texas A&M University
+{{< people limit=2000 title=" " cardView=true where="Type" value="easttexasamuniversity" >}}
 
 
-## Fermilab
-{{< people limit=2000 title=" " cardView=true where="Type" value="fermilab" >}}
+## Fermi National Accelerator Laboratory
+{{< people limit=2000 title=" " cardView=true where="Type" value="ferminationalacceleratorlaboratory" >}}
 
 
 ## Florida State University
@@ -121,12 +121,12 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="georgewashingtonuniversity" >}}
 
 
+## Georgia Institute of Technology
+{{< people limit=2000 title=" " cardView=true where="Type" value="georgiainstituteoftechnology" >}}
+
+
 ## Georgia State University
 {{< people limit=2000 title=" " cardView=true where="Type" value="georgiastateuniversity" >}}
-
-
-## Georgia Tech
-{{< people limit=2000 title=" " cardView=true where="Type" value="georgiatech" >}}
 
 
 ## Harvard University
@@ -151,10 +151,6 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 
 ## Iowa State University
 {{< people limit=2000 title=" " cardView=true where="Type" value="iowastateuniversity" >}}
-
-
-## JLab
-{{< people limit=2000 title=" " cardView=true where="Type" value="jlab" >}}
 
 
 ## Johns Hopkins University
@@ -265,28 +261,12 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="thecatholicuniversityofamerica" >}}
 
 
-## UC Berkeley
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucberkeley" >}}
+## Thomas Jefferson National Accelerator Facility
+{{< people limit=2000 title=" " cardView=true where="Type" value="thomasjeffersonnationalacceleratorfacility" >}}
 
 
-## UC Irvine
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucirvine" >}}
-
-
-## UC San Diego
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucsandiego" >}}
-
-
-## UC Santa Barbara
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucsantabarbara" >}}
-
-
-## UC Santa Cruz
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucsantacruz" >}}
-
-
-## UCLA
-{{< people limit=2000 title=" " cardView=true where="Type" value="ucla" >}}
+## Tufts University
+{{< people limit=2000 title=" " cardView=true where="Type" value="tuftsuniversity" >}}
 
 
 ## University at Buffalo
@@ -301,6 +281,30 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="universityofarizona" >}}
 
 
+## University of California, Berkeley
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcaliforniaberkeley" >}}
+
+
+## University of California, Irvine
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcaliforniairvine" >}}
+
+
+## University of California, Los Angeles
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcalifornialosangeles" >}}
+
+
+## University of California, San Diego
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcaliforniasandiego" >}}
+
+
+## University of California, Santa Barbara
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcaliforniasantabarbara" >}}
+
+
+## University of California, Santa Cruz
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofcaliforniasantacruz" >}}
+
+
 ## University of Chicago
 {{< people limit=2000 title=" " cardView=true where="Type" value="universityofchicago" >}}
 
@@ -313,8 +317,8 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="universityofflorida" >}}
 
 
-## University of Hawai'i at Manoa
-{{< people limit=2000 title=" " cardView=true where="Type" value="universityofhawaiiatmanoa" >}}
+## University of Hawaiʻi at Mānoa
+{{< people limit=2000 title=" " cardView=true where="Type" value="universityofhawaiʻiatmānoa" >}}
 
 
 ## University of Illinois Chicago
@@ -391,10 +395,6 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 
 ## University of Washington
 {{< people limit=2000 title=" " cardView=true where="Type" value="universityofwashington" >}}
-
-
-## University of Wisconsin, Madison
-{{< people limit=2000 title=" " cardView=true where="Type" value="universityofwisconsinmadison" >}}
 
 
 ## University of Wisconsin–Madison
