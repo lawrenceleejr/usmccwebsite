@@ -3,22 +3,22 @@ title: "Mailing Lists"
 layout: simple
 ---
 
+## Collaboration lists
+
+The collaboration's mailing lists are managed through the membership database, so
+registering as a member puts you on them.
+
+<div class="cc-cta-row">
+  <a class="cc-btn cc-btn-primary" href="https://db.muoncollider.us/register">Register as a member</a>
+</div>
+
 ## usmcc-info
 
-The collaboration's main information list. Anyone can subscribe, whether or not they are a
+An open list for anyone who wants to keep up with collaboration news without becoming a
 member.
 
 <div class="cc-cta-row">
-  <a class="cc-btn cc-btn-primary" href="https://listserv.fnal.gov/scripts/wa.exe?SUBED1=usmcc-info&A=1">Subscribe to usmcc-info</a>
-</div>
-
-## Member lists
-
-The other collaboration lists are managed through the membership database, so registering
-as a member puts you on them.
-
-<div class="cc-cta-row">
-  <a class="cc-btn cc-btn-secondary" href="https://db.muoncollider.us/register">Register as a member</a>
+  <a class="cc-btn cc-btn-secondary" href="https://listserv.fnal.gov/scripts/wa.exe?SUBED1=usmcc-info&A=1">Subscribe to usmcc-info</a>
 </div>
 
 ## Contact addresses

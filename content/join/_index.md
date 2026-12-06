@@ -22,6 +22,6 @@ change this later from your account.
 
 ## After you register
 
-- Subscribe to [usmcc-info](https://listserv.fnal.gov/scripts/wa.exe?SUBED1=usmcc-info&A=1), the collaboration's main information list. Anyone can join it. The other [mailing lists](/join/mailing-lists/) come from the membership database.
+- Registering adds you to the collaboration's [mailing lists](/join/mailing-lists/). To follow collaboration news without becoming a member, anyone can subscribe to [usmcc-info](https://listserv.fnal.gov/scripts/wa.exe?SUBED1=usmcc-info&A=1).
 - Come to a collaboration meeting or another [event](/events/). Meetings are also listed on [Indico](https://indico.muoncollider.us/).
 - If you are new to the field, see the [newcomer guide](/join/start-here/).
