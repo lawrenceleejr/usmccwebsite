@@ -5,18 +5,14 @@ layout: simple
 
 ## Worlds Collide seminar series
 
-*Worlds Collide: Interdisciplinary Considerations for a Future Muon Collider* holds its
-talks on Wednesdays at 2:00 PM Eastern on Zoom; the schedule is on Indico. Speakers come from inside and outside particle
-physics and cover topics such as energy supply, science communication, and the history of big
-science projects. Anyone can attend.
+*Worlds Collide: Interdisciplinary Considerations for a Future Muon Collider* ran from
+January to November 2026, with talks on Wednesdays at 2:00 PM Eastern on Zoom. Speakers
+came from inside and outside particle physics and covered energy supply, science
+communication, the history of big science projects, and ecology at Fermilab. The talks are
+on [Indico](https://indico.muoncollider.us/category/12/).
 
-<div class="cc-cta-row">
-  <a class="cc-btn cc-btn-primary" href="https://indico.muoncollider.us/category/12/">Schedule on Indico</a>
-  <a class="cc-btn cc-btn-secondary" href="https://cern.zoom.us/j/69539646642?pwd=lJ7xH7EbMb87K1wJq6MIpI19AJcLV2.1">Zoom link</a>
-</div>
-
-Recent talks:
-
+- Nov 11, 2026: Wally Levernier, [Ecology and Natural Resource Impact at Fermilab](https://indico.muoncollider.us/event/139/)
+- Oct 28, 2026: Laura Betz, [Bringing NASA's James Webb Space Telescope To The World: The People, the Project, and the Strategic Communication Behind An Extraordinary Achievement](https://indico.muoncollider.us/event/138/)
 - Oct 7, 2026: Margaret Lazarus Dean, [Selling the Moon: Making the Case for Big Science](https://indico.muoncollider.us/event/137/)
 - Sep 2, 2026: Yangyang Cheng, [Romance of the Great Chinese Collider](https://indico.muoncollider.us/event/122/)
 - Feb 25, 2026: Mark Pruitt, [Practicalities of Load Interconnection and Energy Supply](https://indico.muoncollider.us/event/50/)

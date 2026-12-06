@@ -204,3 +204,13 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
     height: 140px;
   }
 }
+
+/* Top menu: the theme shows the full menu from 853px, but with the
+   collaboration menu it only fits from about 1000px; in between every item
+   wrapped mid-word (a common laptop width at 125-150% zoom). Use the menu
+   button up to 1023px instead. */
+@media (min-width: 853px) and (max-width: 1023px) {
+  .main-menu > div > nav.md\:flex { display: none !important; }
+  .main-menu > div > div.md\:hidden { display: flex !important; }
+  .main-menu > div.md\:hidden { display: block !important; }
+}
