@@ -15,10 +15,10 @@ scale and beyond.**
 Exploration of the energy frontier has led to some of the most fundamental discoveries of
 the last century. To continue this exploration into the future, a paradigm shift is
 needed. We cannot simply build larger and larger versions of the same ee and pp machines:
-constraints from cost, available land, and energy efficiency put a cap on the reach of
-these machines.
+constraints from cost, available land, and energy efficiency limit the reach of these
+machines.
 
-A muon collider is an affordable, compact, and energy efficient solution that provides the
+A muon collider is a compact and energy efficient solution that provides the
 potential to explore energies well beyond the 10 TeV scale. But to realize this vision in
 the future, research and development is needed today.
 
