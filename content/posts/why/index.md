@@ -44,6 +44,8 @@ Piggybacking off of planned upgrades for Fermilab's proton complex, there is an
 opportunity to build a Fermilab-sited muon collider, bringing the energy frontier back to
 US soil.
 
+{{< render src="images/fermilab-site-muon-collider.png" alt="Night-time render of the Fermilab site boundary with the rings of a muon collider complex drawn inside it." caption="Concept rendering of muon collider rings on the Fermilab site." >}}
+
 ## More
 
 - The research areas: [physics](/posts/physics/), [accelerator](/posts/accelerator/), [detector](/posts/detector/), and [software](/posts/reconstruction/).

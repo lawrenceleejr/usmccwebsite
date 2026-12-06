@@ -42,6 +42,8 @@ limits of cost, available land, and energy efficiency. A muon collider can reach
 energies in a much smaller ring, and planned upgrades to Fermilab's proton complex make a
 Fermilab site possible.
 
+{{< render src="images/fermilab-chicago.jpg" alt="Night-time render of the Chicago region: the Fermilab site, with collider rings drawn on it, west of the city, and Chicago outlined along Lake Michigan." caption="Fermilab (left), west of Chicago." >}}
+
 [Read more about the science case](/posts/why/)
 
 ## Get involved

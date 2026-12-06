@@ -149,6 +149,11 @@ html.dark .cc-btn-secondary { background: rgba(255, 255, 255, .06); }
   .cc-news .cc-news-item { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; }
 }
 
+/* Figures from assets/ ({{< render >}} shortcode) */
+.cc-render { margin: 1.5rem 0 !important; }
+.cc-render img { display: block; width: 100%; height: auto; border-radius: .4rem; margin: 0 !important; }
+.cc-render figcaption { margin-top: .5rem; font-size: .85rem; color: var(--cc-muted); }
+
 /* Paper feed (Papers page) */
 .cc-papers { list-style: none; padding-left: 0 !important; margin: 1rem 0 !important; }
 .cc-papers li { margin: 0 0 .9rem !important; padding-left: 0 !important; }

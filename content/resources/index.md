@@ -68,7 +68,11 @@ See the [Papers](/papers/) page for featured papers and a live feed of new muon 
 
 [USMCC LaTeX template](/files/USMCC_LaTeX_template.zip) (zip) - REVTeX 4.2 document with the USMCC logo, ready for Overleaf
 
-## Wallpapers
+## Images and wallpapers
+
+{{< assetlink src="images/fermilab-chicago.jpg" text="Fermilab and Chicago" >}} (JPEG, 2880 × 1200, 0.8 MB) - render of the Chicago region with the Fermilab site and collider rings outlined
+
+{{< assetlink src="images/fermilab-site-muon-collider.png" text="Muon collider on the Fermilab site" >}} (PNG, 3840 × 2560, 7.6 MB) - render of muon collider rings inside the Fermilab site boundary
 
 [MAIA wallpaper pack](https://www.dropbox.com/scl/fi/4r90rpv1w6kwl8lfshoim/MAIA_WallpaperPack_260930.zip?rlkey=h2ssccxzetjufr67zig18waw9&dl=1) (zip, 102 MB) - 11 renders of the MAIA detector concept with simulated muon collider events, 3840 × 2160
 

@@ -1,0 +1,13 @@
+{{- /* A figure from an image in assets/, served as a resized WebP with
+       srcset (the originals are large), plus an optional caption.
+       Usage: {{< render src="images/x.png" alt="..." caption="..." >}} */ -}}
+{{- $img := resources.Get (.Get "src") -}}
+{{- if not $img }}{{ errorf "render: %s not found in assets/" (.Get "src") }}{{ end -}}
+{{- $widths := slice 800 1400 2000 -}}
+{{- $set := slice -}}
+{{- range $widths }}{{ if lt . $img.Width }}{{ $r := $img.Resize (printf "%dx webp q82" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ end }}{{ end -}}
+{{- $default := $img.Resize (printf "%dx webp q82" (cond (lt $img.Width 1400) $img.Width 1400)) -}}
+<figure class="cc-render">
+  <img src="{{ $default.RelPermalink }}" {{ with $set }}srcset="{{ delimit . ", " }}" sizes="(min-width: 1024px) 70ch, 100vw"{{ end }} width="{{ $default.Width }}" height="{{ $default.Height }}" alt="{{ .Get "alt" }}" loading="lazy">
+  {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

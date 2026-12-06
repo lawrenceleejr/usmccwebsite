@@ -1,0 +1,6 @@
+{{- /* Link to the original of a file in assets/ (published as is).
+       Usage: {{< assetlink src="images/x.png" text="Download" >}} */ -}}
+{{- $r := resources.Get (.Get "src") -}}
+{{- if not $r }}{{ errorf "assetlink: %s not found in assets/" (.Get "src") }}{{ end -}}
+<a href="{{ $r.RelPermalink }}" download>{{ .Get "text" | default (path.Base (.Get "src")) }}</a>
+{{- /**/ -}}
