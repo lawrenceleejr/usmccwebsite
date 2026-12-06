@@ -254,3 +254,16 @@ html.dark #TOCView { scrollbar-color: rgba(var(--color-neutral-300), .35) transp
 #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-400), .7); }
 html.dark #TOCView::-webkit-scrollbar-thumb { background: rgba(var(--color-neutral-300), .35); }
 html.dark #TOCView::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-neutral-300), .6); }
+
+/* Menu links to other sites (Membership database, Indico) get a small ↗,
+   desktop dropdowns and the phone menu alike. The arrow is hidden from
+   screen readers (the "/ ''" alt text). */
+.menuhide a[target="_blank"] p::after,
+#menu-wrapper a[target="_blank"] p::after {
+  content: "\2197";
+  content: "\2197" / "";
+  display: inline-block;
+  margin-left: .3em;
+  font-size: .8em;
+  opacity: .7;
+}
