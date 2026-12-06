@@ -1,6 +1,13 @@
 ---
 title: Meet the members of the US Muon Collider Collaboration
 ---
+<div class="cc-stats">
+  <div><div class="cc-stat-num">{{< members "members" >}}</div><div class="cc-stat-label">Members</div></div>
+  <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>
+</div>
+
+The {{< members "listed" >}} members below have chosen to be listed publicly; the counts and charts cover all members.
+
 <div class="people-charts">
 <div class="people-chart">
 Area
@@ -67,7 +74,7 @@ data: {
 </div>
 
 
-If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fnal.gov).
+To join the collaboration, [register in the membership database](https://db.muoncollider.us/register).
 
 ## Argonne National Laboratory
 {{< people limit=2000 title=" " cardView=true where="Type" value="argonnenationallaboratory" >}}
@@ -413,4 +420,4 @@ If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fn
 {{< people limit=2000 title=" " cardView=true where="Type" value="yaleuniversity" >}}
 
 
-If you'd like to join the collaboration, [reach out to us](mailto:usmcc-coord@fnal.gov).
+To join the collaboration, [register in the membership database](https://db.muoncollider.us/register).
