@@ -58,8 +58,8 @@ question isn't here, [email us](mailto:usmcc-coord@fnal.gov).
   <summary>Is it realistic, and when could it be built?</summary>
   <div class="cc-faq-body">
     <p>Current estimates put technical readiness about 20 years away, which would make a
-    muon collider the fastest route to energies beyond the LHC. The 2023 P5 report
-    recommended muon collider R&amp;D, and planned upgrades to Fermilab's proton complex
+    muon collider the fastest route to energies beyond the LHC. The 2023 P5 report and the
+    2025 National Academies EPP report both recommended muon collider R&amp;D, and planned upgrades to Fermilab's proton complex
     open the possibility of building the collider at Fermilab. Keeping to that timeline
     depends on funding the R&amp;D program now.</p>
   </div>
@@ -74,7 +74,8 @@ question isn't here, [email us](mailto:usmcc-coord@fnal.gov).
     in principle produces detectable radiation. Neutrinos are already everywhere: at the
     Earth's surface, ten trillion solar and atmospheric neutrinos pass through your hand
     every second, and some interact with the atoms in it. So the question is quantitative:
-    would a muon collider produce enough to be a problem? Detailed studies indicate that,
+    would a muon collider produce enough to be a problem? Detailed studies have looked at
+    this, and preliminary results indicate that,
     with dedicated mitigation, neutrino-induced radiation from a 10 TeV collider ring 200
     meters underground would be well below the US occupational radiation limit for the
     general public.</p>

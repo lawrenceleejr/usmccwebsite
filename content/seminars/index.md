@@ -5,8 +5,8 @@ layout: simple
 
 ## Worlds Collide seminar series
 
-*Worlds Collide: Interdisciplinary Considerations for a Future Muon Collider* meets on
-Wednesdays at 2:00 PM Eastern on Zoom. Speakers come from inside and outside particle
+*Worlds Collide: Interdisciplinary Considerations for a Future Muon Collider* holds its
+talks on Wednesdays at 2:00 PM Eastern on Zoom; the schedule is on Indico. Speakers come from inside and outside particle
 physics and cover topics such as energy supply, science communication, and the history of big
 science projects. Anyone can attend.
 
