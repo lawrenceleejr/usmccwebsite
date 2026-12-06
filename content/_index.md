@@ -52,7 +52,7 @@ colliders before.
 
 <div class="cc-steps">
   <div class="cc-step"><div class="cc-step-n">1</div><h4>Register</h4><p>Sign up in the <a href="https://db.muoncollider.us/register">membership database</a>. The USMCC office reviews new registrations.</p></div>
-  <div class="cc-step"><div class="cc-step-n">2</div><h4>Join the mailing list</h4><p>Meeting and seminar announcements go to the <a href="/join/mailing-lists/">coordination list</a>.</p></div>
+  <div class="cc-step"><div class="cc-step-n">2</div><h4>Get the announcements</h4><p>The collaboration's <a href="/join/mailing-lists/">mailing lists</a> come from the membership database, so registering puts you on them.</p></div>
   <div class="cc-step"><div class="cc-step-n">3</div><h4>Come to a meeting</h4><p>Seminars and collaboration meetings are listed on <a href="https://indico.muoncollider.us/">Indico</a>.</p></div>
 </div>
 
