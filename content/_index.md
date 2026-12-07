@@ -59,4 +59,4 @@ colliders before.
 
 {{< list limit=3 where="Type" value="event_items_upcoming" title="Upcoming events" cardView=false >}}
 
-{{< newslist limit=3 lines=2 title="News" >}}
+{{< newslist limit=5 lines=2 title="News" >}}
