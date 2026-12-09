@@ -8,6 +8,7 @@ layout: simple
 <!-- Add featured papers to the top of this list by hand:
      - [Title](link), short description or venue -->
 
+- [μCATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges](https://arxiv.org/abs/2612.08521), Alharthy et al. (2026)
 - [Muon Collider: Towards the Energy Frontier](https://arxiv.org/abs/2611.22982), Palmer, Schulte, and Shiltsev (2026)
 - [Report of the National Lab Accelerator Study Group for a Muon Collider](https://arxiv.org/abs/2611.06680), Gourlay et al. (2026)
 - [Input to the SCAC Facilities Subcommittee from the U.S. Muon Collider Collaboration](https://arxiv.org/abs/2609.37117), Jindariani et al. (2026)
