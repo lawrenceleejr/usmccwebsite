@@ -204,7 +204,6 @@ with open(output_file, "w") as f:
     f.write('  <div><div class="cc-stat-num">{{< members "members" >}}</div><div class="cc-stat-label">Members</div></div>\n')
     f.write('  <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>\n')
     f.write('</div>\n\n')
-    f.write('The {{< members "listed" >}} members below have chosen to be listed publicly; the counts and charts cover all members.\n\n')
     f.write('<div class="people-charts">\n')
     f.write('<div class="people-chart">\n')
     f.write('Area\n')

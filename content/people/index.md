@@ -6,8 +6,6 @@ title: Meet the members of the US Muon Collider Collaboration
   <div><div class="cc-stat-num">{{< members "institutions" >}}</div><div class="cc-stat-label">Institutions</div></div>
 </div>
 
-The {{< members "listed" >}} members below have chosen to be listed publicly; the counts and charts cover all members.
-
 <div class="people-charts">
 <div class="people-chart">
 Area
